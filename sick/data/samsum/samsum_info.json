@@ -1,0 +1,27 @@
+{
+  "source": "arxiv",
+  "revision": null,
+  "differences_from_original": [],
+  "splits": {
+    "train": {
+      "n": 14732,
+      "expected": 14732,
+      "empty_dialogue_ids": [
+        "13828807"
+      ],
+      "sha256": "8a3d0322b0acce1f951f111aba156883e1f518a5686d8eaae22838ef890e3992"
+    },
+    "validation": {
+      "n": 818,
+      "expected": 818,
+      "empty_dialogue_ids": [],
+      "sha256": "0221867dc6fdb80c311ad5f3e5b4a8c9e7d74b100af7001069002709721cc8ed"
+    },
+    "test": {
+      "n": 819,
+      "expected": 819,
+      "empty_dialogue_ids": [],
+      "sha256": "3593cb7847f147bd3f1ece2dd1545c980727c6a29dd09ecefb286a645bedaf47"
+    }
+  }
+}

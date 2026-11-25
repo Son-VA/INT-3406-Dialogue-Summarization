@@ -1,110 +1,94 @@
-# INT-3406: Tóm tắt hội thoại trên tập dữ liệu SAMSum
+# INT-3406: Tóm tắt hội thoại trên SAMSum
 
-Bài tập lớn môn Xử lý ngôn ngữ tự nhiên (INT-3406): tái hiện và so sánh thống nhất ba phương pháp tóm tắt hội thoại **S-BART** (NAACL 2021), **SICK / SICK++** (COLING 2022) và **InstructDS** (EMNLP 2023) cùng các baseline chuẩn trên bộ dữ liệu **SAMSum**.
+Tái hiện và so sánh S-BART (NAACL 2021), SICK / SICK++ (COLING 2022), InstructDS (EMNLP 2023) cùng các baseline trên tập dữ liệu SAMSum.
 
 ## Cấu trúc thư mục
 
 ```text
 .
-├── baselines/          # Baseline trích xuất (Lead-3, Longest-3) và fine-tune BART-base / BART-large (D)
-├── sbart/              # Tái hiện S-BART (A)
-├── sick/               # Tái hiện SICK / SICK++ và bản SAMSum chuẩn (B)
-├── instructds/         # Tái hiện InstructDS (C)
-├── eval/               # Script chấm điểm chung, tạo bảng phân tích lỗi, chọn theo đồng thuận (D)
-├── predictions/        # Đầu ra dự đoán thống nhất <model>.jsonl và nhật ký chạy <model>.meta.json
-├── demo/               # Ứng dụng demo Gradio so sánh các mô hình (D)
-└── report/             # Bảng kết quả, dàn ý báo cáo và mẫu nhật ký chạy
+├── baselines/          # Lead-3, Longest-3, BART-base và BART-large
+├── sbart/              # S-BART
+├── sick/               # SICK / SICK++ và dữ liệu SAMSum
+├── instructds/         # InstructDS
+├── eval/               # Chấm điểm chung, phân tích lỗi và consensus
+├── predictions/        # Kết quả dự đoán <model>.jsonl và <model>.meta.json
+├── demo/               # Demo Gradio
+└── report/             # Bảng kết quả
 ```
 
-## Bộ dữ liệu SAMSum dùng chung
+## Dữ liệu SAMSum
 
-Cả nhóm thống nhất dùng chung một bản SAMSum gốc từ arXiv (`corpus.7z`) đã lưu tại `sick/data/samsum/` để đảm bảo mọi mô hình cùng số lượng mẫu và khớp chính xác `id`:
+Mọi mô hình dùng chung bản SAMSum gốc từ arXiv (`corpus.7z`) tại `sick/data/samsum/` (được cung cấp trong nhánh `sick`; khi chạy độc lập trước khi gộp nhánh, truyền `--test` hoặc `--samsum_dir` trỏ tới bộ dữ liệu này). SHA256 bên dưới tính theo định dạng xuống dòng LF:
 
-| Tập dữ liệu | Số hội thoại | Ghi chú | SHA256 |
+| Tập | Số mẫu | Ghi chú | SHA256 |
 | --- | ---: | --- | --- |
-| `train.jsonl` | 14.732 | Có 1 hội thoại rỗng (`id=13828807`) | `8a3d0322b0acce1f951f111aba156883e1f518a5686d8eaae22838ef890e3992` |
-| `validation.jsonl` | 818 | Không có hội thoại rỗng | `0221867dc6fdb80c311ad5f3e5b4a8c9e7d74b100af7001069002709721cc8ed` |
-| `test.jsonl` | 819 | Tập kiểm thử chấm Bảng 2 | `3593cb7847f147bd3f1ece2dd1545c980727c6a29dd09ecefb286a645bedaf47` |
+| `train.jsonl` | 14.732 | 1 hội thoại rỗng (`id=13828807`) | `86941cc00f67f59ea6f68290df34152f51fdcf545056ab7e6dfc4ea9e9c407bc` |
+| `validation.jsonl` | 818 | | `0c72c0a12da3f4e7544abe3caf4f206555713160d94d25802e7ca0eb43de3e0b` |
+| `test.jsonl` | 819 | | `bac9728a3f358493da3b2ca075f381e638702e278cf6ad057685aadaffaf78b5` |
 
-## Quy ước nộp kết quả cho bảng so sánh chung (Bảng 2)
+## Quy ước file kết quả
 
-Mỗi mô hình nộp 2 file vào thư mục `predictions/`:
+Mỗi mô hình lưu hai file trong `predictions/`:
 
-1. `predictions/<model>.jsonl`: đủ đúng **819 dòng** tương ứng tập `test.jsonl`, mỗi dòng là một đối tượng JSON gồm `id` và `summary`:
+1. `predictions/<model>.jsonl`: đủ 819 dòng khớp `id` tập test, mỗi dòng dạng:
    ```json
    {"id": "13862856", "summary": "Hannah needs Betty's number and Amanda tells her to ask Larry."}
    ```
-2. `predictions/<model>.meta.json`: nhật ký chạy theo mẫu tại `report/run_log_template.json` (loại GPU, số tham số, số giờ huấn luyện, số giây suy luận mỗi hội thoại, batch size, seed, ghi chú nếu thu nhỏ hoặc dùng checkpoint công bố).
+2. `predictions/<model>.meta.json`: cùng dạng với `predictions/lead3.meta.json`.
 
-Tên file chuẩn cho 8 hệ thống trong Bảng 2:
-`lead3`, `longest3`, `bart_base`, `bart_large`, `sbart`, `sick`, `sickpp`, `instructds`.
+Tên file của 8 hệ thống trong Bảng 2: `lead3`, `longest3`, `bart_base`, `bart_large`, `sbart`, `sick`, `sickpp`, `instructds`. Mỗi paper có thêm kết quả từ script gốc (Bảng 1) và file `CHANGES.md`.
 
-Ngoài ra, thành viên phụ trách từng paper nộp thêm kết quả chấm từ script của chính paper (để điền Bảng 1) và file `CHANGES.md` liệt kê các thay đổi trong repo gốc.
-
-## Cài đặt và chạy nhanh phần dùng chung (D)
+## Cài đặt và chạy
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 1. Chạy baseline trích xuất (Lead-3, Longest-3)
+Baseline trích xuất (Lead-3, Longest-3):
 
 ```bash
 python baselines/extractive.py
 ```
 
-### 2. Chạy baseline BART-base và BART-large (trên GPU Kaggle/Colab)
+Baseline BART-base và BART-large (GPU, hoặc chạy trên Kaggle bằng `baselines/bart_kaggle.ipynb`):
 
 ```bash
-# Fine-tune BART-base
-python baselines/train_bart.py --model_name facebook/bart-base --out_name bart_base --batch_size 8 --grad_accum 4
+python baselines/train_bart.py --model_name facebook/bart-base --out_name bart_base --batch_size 8 --grad_accum 4 --eval_batch_size 16
+python baselines/train_bart.py --model_name facebook/bart-large --out_name bart_large --batch_size 4 --grad_accum 8 --eval_batch_size 8
 
-# Fine-tune BART-large
-python baselines/train_bart.py --model_name facebook/bart-large --out_name bart_large --batch_size 4 --grad_accum 8
-
-# Bước lùi: chỉ suy luận từ checkpoint BART đã fine-tune trên SAMSum
-python baselines/train_bart.py --model_name <hf-checkpoint-id> --out_name bart_large --eval_only
+# Chỉ suy luận từ checkpoint có sẵn
+python baselines/train_bart.py --model_name <checkpoint> --out_name bart_large --eval_only
 ```
 
-Có thể mở `baselines/bart_kaggle.ipynb` trên Kaggle (Accelerator: GPU T4 x2, Internet: On) để chạy nền bằng *Save & Run All*.
-
-### 3. Chấm điểm thống nhất và sinh Bảng 2
+Đánh giá thống nhất và xuất Bảng 2:
 
 ```bash
-# Kiểm tra sanity check (tham chiếu so với chính nó phải ra 100.00)
 python eval/evaluate.py --sanity_check
-
-# Chấm một mô hình cụ thể (thêm --skip_bertscore nếu chạy nhanh trên CPU)
 python eval/evaluate.py --pred predictions/lead3.jsonl --skip_bertscore
-
-# Chấm toàn bộ file trong predictions/ và cập nhật report/table2_comparison.md
 python eval/evaluate.py --all --out_table report/table2_comparison.md
 ```
 
-### 4. Tạo bảng phân tích lỗi mù (100 hội thoại + 20 hiệu chỉnh)
+Tạo bảng phân tích lỗi, tính kappa và mở khóa kết quả (lưu khóa ở thư mục riêng ngoài repo và tách khỏi thư mục CSV gửi người chấm):
 
 ```bash
 python eval/make_error_sheet.py build \
-  --preds BART-large=predictions/bart_large.jsonl \
-          S-BART=predictions/sbart.jsonl \
-          SICK=predictions/sick.jsonl \
-          InstructDS=predictions/instructds.jsonl \
-  --out_dir eval/error_analysis
+  --preds BART-large=predictions/bart_large.jsonl S-BART=predictions/sbart.jsonl SICK=predictions/sick.jsonl InstructDS=predictions/instructds.jsonl \
+  --out_dir ../error_sheets \
+  --key_out ../error_key.json
+
+python eval/make_error_sheet.py kappa --calib_csvs ../error_sheets/calib_1.csv ../error_sheets/calib_2.csv ../error_sheets/calib_3.csv ../error_sheets/calib_4.csv
+python eval/make_error_sheet.py unblind --labeled_csv ../error_sheets/main_100.csv --key ../error_key.json
 ```
 
-### 5. Cải tiến chọn theo đồng thuận (Consensus)
+Chọn theo đồng thuận giữa các mô hình:
 
 ```bash
-python eval/consensus.py \
-  --preds predictions/sbart.jsonl predictions/sick.jsonl predictions/instructds.jsonl \
-  --metric rouge1 \
-  --out predictions/consensus.jsonl
+python eval/consensus.py --preds predictions/sbart.jsonl predictions/sick.jsonl predictions/instructds.jsonl --metric rouge1 --out predictions/consensus.jsonl
 ```
 
-### 6. Chạy demo Gradio
+Demo Gradio:
 
 ```bash
 python demo/app.py
-# Hoặc bật suy luận trực tiếp BART-large (và InstructDS trên GPU):
-python demo/app.py --bart_model runs/bart_large/best --share
+python demo/app.py --bart_model runs/bart_large/best --instructds_model binwang/InstructDS --share
 ```

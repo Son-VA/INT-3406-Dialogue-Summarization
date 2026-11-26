@@ -3,7 +3,7 @@ import json
 from pathlib import Path
 
 REPO_ROOT = Path(__file__).resolve().parent.parent
-SAMSUM_DIR = REPO_ROOT / "sick" / "data" / "samsum"
+SAMSUM_DIR = REPO_ROOT / "data" / "samsum"
 SAMSUM_TEST = SAMSUM_DIR / "test.jsonl"
 
 

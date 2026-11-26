@@ -144,7 +144,12 @@ def load_meta(pred_path):
     return {}
 
 
-def evaluate_one(pred_path, test_rows, bertscore_model, skip_bertscore):
+def evaluate_one(pred_path, test_rows, test_sha, bertscore_model, skip_bertscore):
+    meta = load_meta(pred_path)
+    meta_sha = meta.get("dataset_test_sha256")
+    if meta_sha and meta_sha != test_sha:
+        raise ValueError(f"{pred_path.name}: test sha mismatch ({meta_sha[:12]} != {test_sha[:12]})")
+
     preds = load_aligned(pred_path, test_rows)
     refs = [r["summary"].strip() for r in test_rows]
     dialogues = [r["dialogue"] for r in test_rows]
@@ -155,7 +160,6 @@ def evaluate_one(pred_path, test_rows, bertscore_model, skip_bertscore):
     breakdown = compute_breakdown(per_sample, dialogues)
     bs = None if skip_bertscore else compute_bertscore(preds, refs, bertscore_model)
 
-    meta = load_meta(pred_path)
     key = pred_path.stem
     display_map = dict(CANONICAL_MODELS)
     return {
@@ -301,7 +305,7 @@ def main():
 
     results_by_key = {}
     for pf in pred_files:
-        res = evaluate_one(pf, test_rows, args.bertscore_model, args.skip_bertscore)
+        res = evaluate_one(pf, test_rows, test_sha, args.bertscore_model, args.skip_bertscore)
         results_by_key[res["model"]] = res
         rg = res["rouge"]
         bs_str = f" | BS-F1 {res['bertscore']['f1']:.2f}" if res["bertscore"] else ""

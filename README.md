@@ -8,8 +8,9 @@ Tái hiện và so sánh S-BART (NAACL 2021), SICK / SICK++ (COLING 2022), Instr
 .
 ├── baselines/          # Lead-3, Longest-3, BART-base và BART-large
 ├── sbart/              # S-BART
-├── sick/               # SICK / SICK++ và dữ liệu SAMSum
+├── sick/               # SICK / SICK++
 ├── instructds/         # InstructDS
+├── data/samsum/        # Bộ dữ liệu SAMSum cục bộ (trong .gitignore)
 ├── eval/               # Chấm điểm chung, phân tích lỗi và consensus
 ├── predictions/        # Kết quả dự đoán <model>.jsonl và <model>.meta.json
 ├── demo/               # Demo Gradio
@@ -18,7 +19,7 @@ Tái hiện và so sánh S-BART (NAACL 2021), SICK / SICK++ (COLING 2022), Instr
 
 ## Dữ liệu SAMSum
 
-Mọi mô hình dùng chung bản SAMSum gốc từ arXiv (`corpus.7z`) tại `sick/data/samsum/` (được cung cấp trong nhánh `sick`; khi chạy độc lập trước khi gộp nhánh, truyền `--test` hoặc `--samsum_dir` trỏ tới bộ dữ liệu này). SHA256 bên dưới tính theo định dạng xuống dòng LF:
+Mọi mô hình dùng chung bản SAMSum gốc từ arXiv (`corpus.7z`). Đặt 3 file `train.jsonl`, `validation.jsonl`, `test.jsonl` vào `data/samsum/` (thư mục `data/` nằm trong `.gitignore`, không commit lên Git), hoặc truyền đường dẫn riêng bằng `--test` / `--samsum_dir`. SHA256 bên dưới tính theo định dạng xuống dòng LF:
 
 | Tập | Số mẫu | Ghi chú | SHA256 |
 | --- | ---: | --- | --- |

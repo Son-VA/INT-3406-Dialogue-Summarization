@@ -1,0 +1,17 @@
+{
+  "model": "bart_large",
+  "backbone": "facebook/bart-large",
+  "mode": "finetune",
+  "checkpoint_source": "runs/bart_large/best",
+  "params": 406291456,
+  "gpu": "Tesla T4",
+  "train_hours": 0.808,
+  "infer_sec_per_dialogue": 0.1849,
+  "batch_size": 32,
+  "seed": 42,
+  "epochs": 3.0,
+  "num_beams": 4,
+  "fp16": true,
+  "n_test": 819,
+  "dataset_test_sha256": "bac9728a3f358493da3b2ca075f381e638702e278cf6ad057685aadaffaf78b5"
+}

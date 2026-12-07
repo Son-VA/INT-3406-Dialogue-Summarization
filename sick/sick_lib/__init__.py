@@ -1,0 +1,1 @@
+# Thư viện dùng chung của SICK / SICK++, lấy từ code gốc.

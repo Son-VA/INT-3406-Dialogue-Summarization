@@ -1,4 +1,3 @@
-# Xây dựng đầu vào cho SICK và target(tri thức suy ra từ tóm tắt) cho SICK++ từ hội thoại SAMSum và file commonsense.
 import glob
 import json
 import os
@@ -6,14 +5,12 @@ from collections import Counter
 
 SPLITS = ("train", "validation", "test")
 
-# 5 quan hệ mà paper dùng.
 RELATIONS = ("xIntent", "xWant", "xNeed", "xReason", "HinderedBy")
 
 UPSTREAM_FIXED_TARGET_INDEX = 6054
 UPSTREAM_FIXED_TARGET_ID = "13828807"
 UPSTREAM_FIXED_TARGET_TEXT = "problem with presentation."
 
-# Đường dẫn của các file commonsense.
 def expected_files(variant, selector, split):
     if variant == "paracomet":
         files = {"dialogue": f"paracomet/dialogue/samsum/dialog_{split}_split5_collated.json"}
@@ -35,7 +32,6 @@ def expected_files(variant, selector, split):
         raise ValueError(f"unknown variant {variant!r}")
     return files
 
-# Tìm file commonsense theo đường dẫn tương đối rel_path trong thư mục comet_dir.
 def locate(comet_dir, rel_path):
     exact = os.path.join(comet_dir, rel_path)
     if os.path.isfile(exact):
@@ -58,7 +54,6 @@ def load_json(path):
     with open(path, encoding="utf-8") as f:
         return json.load(f)
 
-# Chèn suy luận COMET vào sau một lượt nói hoặc chèn câu mô tả nếu lượt nói là tin nhắn ảnh/video/file/link/vị trí.
 def process_media_msg(sentence, person, commonsense):
     if ("<file_photo>" in sentence) or ("<photo_file>" in sentence) or ("<file_picture>" in sentence):
         return "<I> " + person + " sent a photo. </I>" + "\n"
@@ -84,7 +79,6 @@ def _para_relation(relation):
 
 
 class SickInputBuilder:
-    # Dựng chuỗi đầu vào cho encoder (hội thoại + tri thức) và target tri thức cho SICK++.
     def __init__(self, comet_dir, variant="paracomet", selector="sbert", relation="xIntent",
                  supervision_relation="xIntent"):
         if selector not in ("sbert", "relation"):
@@ -98,7 +92,6 @@ class SickInputBuilder:
         self.stats = Counter()
         self._cache = {}
 
-    # Đọc các file tri thức của một split vào bộ nhớ.
     def load_split(self, split):
         
         out = {}
@@ -109,7 +102,6 @@ class SickInputBuilder:
         self._cache[split] = out
         return out
 
-    # Xây dựng đầu vào SICK cho một hội thoại: mỗi lượt nói, theo sau là một dòng <I> suy luận </I>.
     def build_input(self, split, dialog_id, raw_dialogue):
         files = self._cache[split]
         dia_all, z = files["dialogue"], files.get("z")
@@ -150,7 +142,6 @@ class SickInputBuilder:
             self.stats[f"{split}_keyerror_fallback_raw"] += 1
             return raw_dialogue
 
-    # Xây dựng target cho decoder phụ SICK++.
     def build_target(self, index, dialog_id):
         files = self._cache["train"]
         w, summ_all = files.get("w"), files.get("summary")
@@ -201,7 +192,6 @@ def write_jsonl(path, rows):
             n += 1
     return n
 
-# Danh sách các id hội thoại trong một split của SAMSum, theo thứ tự xuất hiện trong file test.jsonl.
 def speakers_of(dialogue):
     names = []
     for line in dialogue.replace("\r\n", "\n").split("\n"):
@@ -211,7 +201,6 @@ def speakers_of(dialogue):
                 names.append(name)
     return names
 
-# Kiểm tra các id hội thoại có trong bảng tri thức hay không, trả về số id thiếu.
 def check_ids(ids, table):
     if table is None:
         return 0

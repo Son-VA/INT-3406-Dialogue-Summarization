@@ -1,0 +1,826 @@
+num_beams: 20
+ rouge1: 52.5922
+ rouge2: 27.5646
+ rougeL: 43.6045
+ rougeLsum: 48.4557
+ bert-score: 0.7136709999999999
+
+Hannah is looking for Betty's number. Larry called Betty the last time Amanda and Hannah were at the park together. Hannah will text Larry.
+Eric and Rob are watching some of Russian comedian's stand-up on youtube. They find it funny.
+Lenny will buy the first or the third pair of purple trousers from Bob.
+Emma doesn't want to cook for dinner tonight. She will be home soon and will tell Will when she gets home.
+Jane is in Warsaw. Ollie has a party on the 18th. They will meet for lunch on Friday at 6 pm. Jane has already eaten all the pastries. She is going to Morocco.
+Benjamin, Elliot, Daniel and Hilary are going to meet at the conference hall at 2 pm to have lunch with French people who work on the history of food in colonial Mexico.
+Max and Payton are looking for websites to buy clothes from. Max will check them out. Payton usually buys things from 2 or 3 of them. She likes browsing, trying on, and seeing how she looks, but not always buying. She also likes reading.
+Rita and Tina are tired and falling asleep at work.
+Beatrice is in town, shopping. There are nice scarfs in the shop next to the church, but Leo doesn't need one.
+Eric doesn't know if he can come to Ivan's brother's wedding. He has a lot to do at home. Ivan will take care of Eric's parents.
+Wanda and Gina are going to make a party on Friday. Gina will take Wanda's father car and go grocery shopping with her.
+Martin won two cinema tickets online. He will see the new film with Redford till the end of the week.
+Charlee is in class preparing a performance in Portuguese. The writer is Mrożek.
+Ella is going by car instead of train.
+Luke wants to join Netflix family. Paul will send him the login and password on Sunday. Luke will wire Paul the money every month. Paul is on holidays with his girl for less than 8 days.
+Greg needs to stay after hours. He needs to pick up Johnny. Betsy can't pick him up, because she needs to work long hours.
+Ethan, Toby and Marshall are making fun of Scott.
+Igor has a lot of work to do before his notice period ends in two weeks.
+Clara is rewatching Dear White People on Netflix. Neela hasn't seen it yet. It's about a fictional Ivy League University and the students in one House of Residence. There is a Blackface party held by an elite group of white students. The black students try to break it up and one guy gets a loaded gun pointed at him by a campus policeman. The main character, Sam, presents on college radio. There's also a young black guy called Lionel who
+Mike took his car into the garage today. Someone just crashed into a red Honda looking like Mike's.
+Beth would like to try working in a beauty salon as a work experience. Deirdre will meet with Maxine tomorrow after school and they will have a cuppa and a chat.
+Gloria and Emma have an exam in 4 hours with no breaks. They have to read all the texts and try to write as fast as they can.
+Adam and Karen are worried about May. May doesn't want to see a specialist. Karen will call her friend who's a psychologist.
+Mark lied to Anne about his age. Today Anne saw his passport and he's 40.
+It's Wharton's birthday next week. Heather, Darlene and Walker will buy him a paper shredder. They will ask him if he wants it at the party tomorrow.
+Kelly, Mickey and Ollie are going to see a sculpture garden in Finnland and a Nagoro village in Japan.
+Selah can't see the phone number of the person Myah sent her.
+Eric and Bella's boss appreciated their decision to dismiss the request of client. He was looking forward to bring in new clients which were their current client's competitor.
+Emma is at the rare of the bus. They are going to arrive to NY around 4.30 PM. Ben will come and wake Emma up at 4.15.
+Jesse, Melvin and Lee will chip in for the Christmas foundation to help women and children who escape from abuse.
+Mary is broke. Carter is at the train station. Carter will lend Mary a few boxes.
+Paula asks Charlotte how to pronounce the name of the plant "Natal lily".
+May and Jack are going to have two drinks later.
+Margaret has a terrible headache. Jack should buy her some painkiller.
+Serge is on his way to pick up the film equipment for tonight's shooting. Andrei has an outstanding bill with the company. Serge will let Andrei know if it works out.
+Janice's son wants her to get him a hamster for his birthday. Martina doesn't want it because she got one for her son and it stank up the whole house.
+Daniel, Lucas and Mary have just started playing Inquisition. They love it.
+Judy is attracted to jerks. It didn't work out with Andrew. Bruce is a nice guy but he's too sweet for her.
+Chloe is on TV. James has found it.
+Ala is on her way to a meeting. Tina will let Ala know how the meeting went.
+It's been a year since Sebastian and his partner moved to their new place. Sebastian is satisfied with his decisions. Kevin wishes he had such a partner. Kevin wants to win lottery one day.
+Son will try to come home this weekend. Frank will tell his mother that he will come.
+Ola and Kate are on a trip to Cuba. Momo has recovered from her injury and is frolicking again. Ola lost her scarf in Laos. Kate suggests Ola to look for a new one in a boutique shop.
+Mary doesn't have new John's number.
+Wujek Janek has Tween cows. Ella wants to touch them.
+Stephen took Josh's notebook home. Jack will bring it tomorrow.
+Adele got a new pup biscuit lab. He's 4 months old. The cats keep their distance from him. Speedy wants to play, Poppy and Lulu seem to mother him. There's no fighting. Adele had to wean her previous puppies.
+Kristian and Tabora are playing games. They are choosing between adidas or Nike, watermelon or orange, Superman or Batman, and movies or books.
+Cathy left her sunglasses at Broken's place. She might come over at 10 tonight to pick them up.
+Petra is sleepy and needs to sleep, but nobody is working at the office today.
+Nick proposed to meet up for a drink with Jane, but she turned him down.
+Tim is gay. Adam's friend saw Tim with a guy. Julia and Nate didn't know.
+Lilly is going to be late. Gabriel will order pasta with salmon and basil for himself and Lilly.
+Cara just wanted to pass by Celine's place. Celine will call Cara if she decides to come over in the evening.
+Craig needs help with his computer. Derek will help him in 20 minutes.
+Emma wants to take a stroll with the little ones. Abigail's smog alert app is showing that the norms have been exceeded by 30%.
+Cindy doesn't want Paul to buy red roses.
+Jenny has left her credit card at Mary's shop. She will pick it up whenever she comes.
+Gary and Lara are going to Tom's birthday party at 5 pm. Lara will pick up the cake and get the balloons. Gary has already paid for the cake.
+Paul is close to the Mac. Laura has waited 30 minutes. Paul wrote 15 minutes ago that he was almost there. Laura will see Paul some other time.
+Salma and Hugh like the latest cat meme.
+The results should be announced today. Oliver and Matt got into Stanford. Peter didn't. He will look for another university.
+Smith called in sick, so they couldn't find a replacement.
+Brandon lost his credit card. He blocked it in the bank but it will take time before he gets a new one. Ian will lend him $100.
+Inez, Alicja, Gosia, Patrycja and Inez enjoyed their evening together. They want to do it again before the holidays. They will go to a new restaurant on Wednesday.
+Catherine is sleeping. Ana wants to visit grandma tomorrow. Catherine will call Ana when she wakes up.
+Edson is booking his ticket now.
+Jane and Steven will meet at the main entrance at 4:30.
+Morgan and Suzanne are going to a Maroon 5 concert at Madison Square Garden next week. Morgan has two tickets.
+The city library is organizing a meeting with Tess. Julia will check it out on their facebook.
+Ali left his wallet at Mohammad's place yesterday. Mohammad found it and will bring it to uni tomorrow.
+Laura and Linda will go to an Italian restaurant tomorrow. Linda loves their pasta and brownie.
+Natalie, Martin, Margot, Adam, Mia and Anna will meet on 6th of November at 1930 for Anna's birthday.
+Mia and Elliot are going out for drinks after work tonight. Elliot will pick Mia up.
+Jayden doesn't want to have any children now because he's financially independent and doesn't need them.
+USA won last night. England will play Croatia tomorrow at 2:00.
+John is coming in 10 minutes and wants Ela to give him his walle outside. Ela was talking to her mom, but her phone is free now.
+Mary asked Mark to tell her sister that she is working from home and earning well. Her sister is trying to contact the people Mary works for.
+Fiona is trying to prepare a nice dinner for Chris and asks Tina to help her prepare a tart. She bought the crust but forgot to buy the filling.
+Peadar, Clare, Annette, James, Anne, Helen and Oli are going to Jesus bar. Peadar will join them.
+Ryan and Sebastian are worried about the situation in Ukraine.
+Finn and Zadie are going to visit a Latin American neighborhood called Elephant and Castle tomorrow. They will meet at 2 o'clock at the main entrance.
+Jacob hasn't listened to the song Harry sent him 3 days ago. He will do that later tonight.
+Max is locked out of his room because someone locked the door from outside. Max asks his roommates to let him out as he has to go to the toilet.
+Harry has just bought a new sofa and needs pillows. Kim will tell his mom that grey is the best colour for the sofa.
+Josh needs to buy an iPad. Brian recommends Samsung, Xiaomi or Sony. If Josh wants Samsung, he can get it cheaper for him.
+Olafur, Nathalie and Zoe are going to breakfast at Tiffany's party in Soho on New Year's Eve.
+Andy has a small quiz tomorrow. He will study for it tomorrow.
+Kim is looking for a place to buy fresh ramal fish in Warsaw. Margot suggests the marketplace at Polna street, restaurants' menus and asking about their source. Kim will grill the fish for a special occasion.
+Tom and Ben will meet in the Oval Room at 2 pm. Ben will bring his papers.
+Ashleigh got a job. She and Peter are going to the cinema.
+Reed had a good Saturday. Danna's Saturday was boring. Reed doesn't have a TV because their subscription expired and they don't want to renew it, so he's in bed. He's off tomorrow.
+Alivia has been working on her thesis. She has problems finding research materials. She finds the topic interesting and all, but when she's supposed to write she blankes out and can't type a single word without thinking she sound stupid. Antonio advises her to stop thinking about it and just write.
+Maddie is in Asda. John will buy some white bread and some apples.
+Jordan is going to a funeral of his colleague Brad, who died of liver cancer. Elliot will call Jordan tonight at 8 pm.
+Flo can't get into the salon until the 6th as they are too busy. She will get a touch-up kit at Tesco.
+Rob is at the grocery store. Ann is at a meeting. Rob will buy some fruit and vegetables.
+Melany doesn't remember the last time she got laid.
+Eric and Noah's favourite professor is talking about the recent scandal on the news.
+Jacky thinks David was right yesterday. Jacky will call David when he gets home.
+Rick's last two days in Cancun before flying to Havana. Rick and Chris will skype tomorrow at 3 pm Chris' time.
+Ying shares a photo of her 10 years. Helen, Zazu and Norma are impressed.
+Missy gets out of work at 6. Daniel and Missy are going for drinks after dinner.
+Pete wants Adelle to clean the hamster cage after school.
+Maya will buy 5 earplugs for Randolph at the pharmacy.
+David is coming home for Christmas next week. He will buy his dad an ipad. David will order it online and have it shipped home.
+Isabella listened to Betty's work yesterday. Isabella would like to do something together with Betty.
+Amy will get back to Hollie later as she is working now.
+Huda and Alex are going swimming in 2 hours.
+Janet, Alison, Nicole, Cheryl, Sue and Eric voted for Donald Trump. He didn't attend the inauguration ceremony.
+Rashi is confused about his career options. Rashi's teacher advises him to choose a career based on what interests him.
+Corbin wants to report school violence in Jungang high school. Dimitri will call the department in charge of school violence.
+Marta is looking for a technician to fix PC's. Pablo is on vacation this week, so Marta will ask Cynthia or Elena.
+It's Ann's dad's 50th birthday. He's afraid of heights. Fiona suggests bungee jumping, parachute jump, paragliding, racing, horse riding, paintball, or team play with the whole family. Ann doesn't know how her mum will react.
+Fatima is worried about Alene. Jenson thinks Alene may have a depression and wants her to see a doctor, but Alene won't go. Alene and Jenson are blaming each other and Fatima needs to think what to do if they break up.
+Lisa wants Bob to clean the bathroom. Bob doesn't want to do the work.
+Luke and Martial will let Jose know they are available for team selection tomorrow regardless of their injuries. They will meet up at carrington and go to his office very early.
+Julie and Emily exchange Christmas greetings.
+Ricky doesn't like his new next door neighbors.
+Brenda and Sandra used to work together in the clothes factory. Brenda lives in Stoke now and Sandra lives in Kings Norton, same house, same husband. Sandra has 4 grandchildren now, ages 2, 4, 9 and 15. Brenda has only one grandchild, 7-year-old daughter. Brenda's husband Bill died 5 years ago, he had long black hair and massive sideburns.
+Joan can't go see "A Star is Born" on Wednesday. John will see it on Thursday around 8 pm.
+George wants to meet Donna in a coffee shop or somewhere to discuss a delicate matter. He doesn't want her to come to his place tonight.
+Louis has to leave because his mom is calling him.
+Crystal and Irene are going shopping with their little boy. Irene will take him and she will buy him something.
+Tony sends Amy and Lucas a photo of a cat.
+Matt got his ticket for Dawid Podsiadlo. He will see Thomas and Maria there.
+Chris pushed some girls into the pool. He got them to undress.
+Jeff, Lia and Mico are going to the village party. Lia and Jeff are too tired to go. Mico will drive.
+Paul will couch the game with Matthew on Saturday.
+Fred will pick Luke up at 3:15.
+Jack is going to the casting. He will meet Ryan there.
+Evelyn will stay at home for the holidays. Joanne is going back home. She doesn't want to go to France. She used to like spending Christmas with her family but her parents separated a few months ago. Her dad left her mother for his secretary. Evelyn offers to bring Joanne's mother over for Christmas.
+Raul had a bad night last night. He started off with a fag. Yesterday Jen had broken up with her boyfriend and went to sit with her friend. Jen stayed for the night. Raul was angry all the time. He also had weird dreams about his uncle.
+Angie has severe stomach pain. Dr. McCormick will see Angie in an hour. Ms. Quinn has signed Angie up.
+Kelvin and Naheeda will have their CAT 2 during the statistics class.
+Linda, Ronnie, Karen and Amanda are going to eat pasta for lunch.
+Marty sprained his ankle. Christine will pick up Marcel from school at 4. She will take him to the doctor tomorrow morning.
+Cameron will have to stay out of town for another week. Peyton wants Cameron to deliver the video game to her ASAP.
+Alicja has a job interview tomorrow.
+Paul forgot about his physiotherapy appointment. Emma will be home after midnight. Paul will prepare some food for Emma.
+Sean overslept again.
+Chris invites Tom and his brother to go to a jacuzzi in their garden. They will watch TV from their living room.
+Cindy will call Ela and tell her Harry needs to talk to her urgently.
+Mike didn't have time to take the dog for a walk. Adam will take him with him.
+Murphy is going to Poanań on Tuesday and coming back the same day in the afternoon.
+Gaia has 6 exams this term at the university. Only one of them is really hard.
+Mr. Williams and Ms. Blair will meet for a coffee at her favourite coffee place near the square at 2 p.m.
+Jeff hasn't been to the doctor lately. Jeff has a skin condition. Jeff doesn't have to take meds all the time. Tina has the same thing and takes meds on the daily.
+Kristina, Jannette and Estefania are watching America's top model.
+Daniel is flying to Bologna today and will be there for 2 hours. It may be too short for Marco to see him. Simone will let Marco know if he wants to host him in December.
+Mike can't talk right now. He will call Dale back in 2 hours.
+Timmy had a bad day at work because his boss snapped at him. Gemma is organizing a barbecue at the weekend. Timmy will bring some wine and Gemma will cover the food.
+Pat didn't catch the train. Pat has a project to finish. Bart will unlock the door for Pat. They will see each other tomorrow.
+Ashley is at the camp. Ashley and Erin will meet at the pool or restaurant. The wifi is good in the restaurant area. Ashley is sitting in the back.
+Kate, Tommy and Sam are preparing for the conference. Tommy is paying $10 a month for a prezi.
+Maxwell and Jeanice are grateful to have each other as co-workers. Marcus has been behaving in a strange way recently. Jeanice will let Maxwell know if they can grab a coffee some time and talk about it.
+Mike, Tom and Ben will go for a beer.
+Leah met a creepy guy at the poetry reading last night. He wentogled her out because he thought she had a crush on him. He tried to walk her home even though she told him no.
+Nicky left Sam's place and her phone is off.
+Ken's account was hacked and he wants his money back.
+Tom thanks Alexander for the transport. He arrived safely, although without luggages.
+The university organised a carnival party for children. There are 5 bouncy castles and a huge bouncy dragon in the hall.
+Ian is looking for his green folder. He was sure he left it on the dining room table, but Alex might have put it somewhere else.
+Simon will talk to Adrian when he's free at 5.
+Jen wants to break up with her boyfriend. He owes her money and she's angry with him for not giving it back. She's afraid to ask him to leave because she's afraid it will cause another fight. Jane advises her to cut her losses and move on.
+Poppy is not preparing anything for dinner tonight. Dean will grab something on the way back home. Poppy won't be home tonight.
+Gab wants to meet Kat for a drink, but she's busy and doesn't want to meet him in real life.
+Agatha's economics presentation is ready. Adam finds it interesting.
+Sally and Tim are going to see Imagine Dragons at the ABC Theatre on 12 July. Sally has already bought the tickets.
+Andrew wanted to take Bez's car and go to Krizingen, but it showed low brake fluid level. It was probably a display error. Kate took the car today. Bez is in a hotel now and using a phone credit. He will be home on the 21st in the evening.
+Laura is going to visit her parents next Saturday. Keith will cook lasagne for her.
+Pegah will be back at 22:00. Miriam invited a few people over.
+Pam has to go shopping, cook and clean, so she doesn't have time to pick up balloons for Tom's birthday. Robert will pick them up from a store in the city centre.
+Shelly is volunteering at the food shelter this year. Jody does some charity work every year. Tracy doesn't want to volunteer.
+Max sent Jim his latest music project. Jim will listen to it when he gets home.
+Kane recommends the new 30 seconds to mars album to Shannon.
+Andy will visit Paul in an hour to have a coffee. They will talk about politics with Hannah's father.
+Caroline wants to tug on her testicles again.
+Ron wants Josh to check his email.
+Phoebe doesn't want to go out today because her mum is angry. Phoebe used her perfume and broke it.
+Eve and Rob will meet on Sunday around 3 o'clock.
+Betty and Sandra have a special place in their hearts for men who take care of animals. Sandra's ex-boyfriend broke up with her recently. Betty will be at Sandra's place at 6 and will bring the wine.
+Anna has an app that tells her what clothes to add to her wardrobe. Peter has too many clothes. They play a game about it.
+Dan got an injection with anaesthesis and now he's even more swollen than yesterday.
+Archie is arriving from Southampton around midnight. It might take him an hour to get to Judah's place.
+Chloe hasn't watched the series yet. She will watch it during the weekend.
+Lauren wants to get a small tattoo above the ankle. Tessie knows a couple of guys who do it. Nelly probably won't get a tattoo because she's afraid of pain.
+Wendy thinks the upstairs toilet might be blocked. She hasn't flushed tampons or pads down there. The toilet is a major issue since they got the house. They can't afford to pay the plumber this month. They will wait until the next paycheck.
+There is left-hand traffic in Rowen's country. Kaylen wouldn't be able to drive there.
+Tom wants to go to Robinson Crusoe's island. Jonathan, Kit, Oscar and Oscar think it's insane.
+Emely asks Titus to help her with a task. He cannot read it, but he can see the text on her phone.
+Marco got Aldo's article. It's 12 pages long. Marco will print it and read it now.
+Harris's friend Aoki died yesterday. Harris hasn't seen Aoki for a few months as she lives in Michigan.
+Hannah has a whole list of New Year's resolutions. She wants to lose weight, exercise 3 times a week, learn how to cook, find her future husband and not make any resolutions. Brooklyn doesn't believe in resolutions.
+Trevor is having an affair with Abigail's father. Her father is a church pastor. Trevor and Richard want to get him to pay child support instead of Trevor.
+Julia likes Instagram, Snapchat and sometimes Facebook. Gail likes to spy on people. Julia and Gail talk all the time.
+Miranda called Tom yesterday. She knows Anne and Tom are dating.
+Ella asks her family to confirm that they are coming and share their dietary requirements for the catering company.
+Sarah will reach New York this coming Thursday. Joshua will be waiting for his gift.
+Allison got a scholarship and will celebrate it with Maya and Sarah.
+Sam finishes work at 5. He is not bringing him over tonight. He will bring him in the morning at 9.
+Betty and Phil are going to the cinema tonight. Betty will book the tickets on the website. They will meet at 6.30 and go for a short walk before the movie and for a stroll afterwards. Betty and Phil will have dinner at home afterwards.
+Robert lost his job. He is looking for a new job. Serge offers to send him his CV to a Belgian guy who is thinking of opening a new factory here.
+Lily had an amazing night with a Romanian man from an extremely rich family. He works at LSE in London.
+Sam is looking for a black dress for his wife as a surprise gift. He doesn't want the in-store product. Sarah fashion makes dresses on order as per customer requirements. Sam will place an order at the store.
+Kamden hasn't seen Mckinley in a while because he's been off social media. Kamden uses chat on Facebook to keep in touch with his friends.
+Mike is going to the gym and then home. Jason will come over and play some Destiny 2 on ps4.
+Linda got a new job and is moving to Ohio for 6 months. Daisy will help her pack.
+Hayden has 1 month to write her thesis. Hayden is interested in African studies. Hayden was thinking about working as a flight attendant. Hayden can't work there forever. Hayden doesn't want to die.
+Alan has found a product that has no sugar, no taste, and additional cinnamon flavoring. He found a company that makes it. Robert and Rob are sceptical about it.
+Yaz and Mary are going to slimming club tonight. Yaz will pick Mary up at 6.
+Aaliyah is at the university. Camille is sick. They are having classes in class342 on the second floor.
+Dan sent a video of a woman having a spiritual moment. Aaron and Nathan find it hilarious.
+William has been waiting for 20 minutes. He will be back in 5 minutes.
+Jake booked 3 tickets for 7 pm tomorrow and got a 30% discount.
+Freddie is watching Mad Men on Netflix. Kelly is watching The Crown. Jim is watching I, Zombie. Bob is watching Grimm or Sabrina. Mary is watching Desperate Housewives. Alan is catching up with Friends.
+Sonia and Toni are planning to go to San Sebastian in a month or so. Last year they stayed in an airbnb place next to the Playa de la Concha. The landlady is an old Basque woman who rents a room in the apartment.
+Malik and Samantha are going to try the paleo diet and keto diet together.
+Derek and Phil had a busy day. Phil couldn't close any deal. Some customers are negotiating for days, weeks and then they pull out. Cynthia wants to compare offers.
+Nova and Dominic think Timothée Chalamet looks like a 19th-Century portrait.
+Peter has been busy at work. Lisa wants to improve her health. Peter holds a gym membership. He does weights and runs on the treadmill. Lisa needs to eat better and get more sleep.
+Julia broke Tom's cup. She will buy him a new one.
+Hank and Don's 10-year-old kids are taking part in the CSS tests today. Don doesn't know if he has registered in the system yet. The tests last from 5-8 pm and last 3 hours. Don will bring Oscar and Roger with him. Hank will take his kid.
+Jessica bought a table, six chairs, a vase, a pile of clothes and a black dress for 70 euros at a second hand shop downtown.
+Abigail and Damien are going to church on Sunday. Damien should put on a coat and tie.
+Lucian is not at home. Desiree keeps her pasta in the microwave. Lucian hasn't cooked anything.
+Doug is jealous of Jeni's shoes.
+Tessa wants Chloe to stop texting her boyfriend Jim Andrews.
+Emily and Kate will meet in Pub X at the central station at 5.30. Marta will join them closer to 6.
+Jane is allergic to peanuts. Jane and Ella went to La Perle. Anne and Eddie went to the ER.
+Railey will buy a burger for Tiffany on her way home.
+Ariana is going shopping in Midtown. Aviana wishes she could go with her.
+Jane is going to Value Village with her sister to buy Halloween costumes. Connor got his today at Value Village.
+Mary stayed at home today instead of going to school.
+Tom and Jeffrey are few meters away from Elena and Elena.
+Sophia apologizes to Mason for sending him a kiss photo. She doesn't want him to see her when she doesn't look good.
+Steffen twisted his ancle yesterday. Irene and Dan will give him a lift to the infinity pool. Sandy is going to the vistas de olas.
+Jake, Florence, Margot, Mike and others are going for the research trip to Eswatini. They changed the name of the country last year.
+Christine has the flu. She's not going to school tomorrow. Annie will drop Theraflu sachets through Christine's letterbox.
+Jill called Sarah and told her she cannot snatch Bob from her. Bob was living with Jill but she kicked him out.
+Peter starts his new job at 8 on the 6th. Aggie will get a babysitter then.
+Aimee and Soren are looking for Maryam. Maryam might have gone somewhere with his father.
+George, Robert and Paul are going to play basketball on Friday at 7 p.m. Yousuf will join half an hour later.
+Mitch will drive 1000 km on Sunday, the 29th to take Bill and Sammy to the International camp. Rory will chip in for gas. Bill will arrive around 10 am Sun. Joanna will be picking him up.
+Jones and Angelina will meet today in the afternoon in town.
+Derek doesn't like Fergie's national anthem, but Alyssa thinks it's funny.
+Pam still needs Lauren for tomorrow. The Manager may do some more rota tomorrow. Pam will let Lauren know in the morning. Lauren had a good holiday.
+Harriette went ghost hunting once when she was in high school with her friends to investigate a run-down building in the neighbourhood. She didn't see any ghosts, but she did freak out at hearing a cat meow.
+Jack can't get the application running. Kev will help Jack right now.
+Dan and Angela will meet at school later.
+Shaldona is getting married. She sent Piper a mobile invitation for their wedding. She didn't have time to meet everybody and give the invitation card in person.
+Paula and Ralph will meet with the new person in an hour.
+Ania, Kasia, Jan and Zuzia are going to the church tomorrow to praise Mary the Queen of Poland.
+Harry is waiting for Ema outside. Ema is coming in 2 minutes.
+Jeff, Vladimir, Donald and Tanya are talking about the agreement about the Caspian Sea.
+Joe is tired of his job. Tim's friend Terry quit because he was tired and had an ulcer.
+Judy is going to the new club at Regents Street on Saturday with Miranda and Helen.
+Marlo doesn't want to do presentations in groups. Jamie, Marlo, Jimmy and Alex think they should talk to him to make 3 presentations per team, that gives them 3-4 people per team.
+Nora has just talked on the phone to John's math teacher. John is at school now and Theresa is waiting for him in the park.
+There was a big crowd outside the book shop today. The writer who writes about vampires was there signing copies of his books. Sara is not a fan of his.
+Debbie doesn't know which dress to buy. Kelly is considering buying the red one for herself. Denise thinks the green one is better.
+William and Emilia are angry.
+Mia will use Tom's credit card to buy a flight ticket. She will send him the flight, company and personal data.
+Hugh has a toothache and needs a dentist urgently. Andy recommends ProDent in the centre. Wade recommends Dr. Smith. Hugh and Wade haven't been to the dentist for ages. Hugh is working late today. He will call them and arrange an appointment for tomorrow.
+Ella's mom won a hundred dollars in the lottery.
+There was a car accident on Circle Drive. There were no deaths.
+Bob is watching the game. He has no plans for the weekend. Jim is planning to celebrate his birthday next Wednesday. He might organize a meetup with a few friends at a bar this weekend. Rob will let Jim know if he wants to come.
+There are 20 girls from the village coming over the weekend. Most of them are 40+. Debra is available.
+Mike had an accident on his motorcycle and broke his leg.
+David went to Ethan's house because he had to babysit his sister. His phone was switched off, but he has just turned it back on. Ethan wants to say thanks to David.
+Conrad forgot his keys. Tiffany and Rebecca will be home at 10-11. Conrad will wait for them in the coffee shop.
+There was a strange smell at Kasia's place last night.
+Holly doesn't feel well and won't come to Jake's party tonight.
+Ludmila's favourite dinosaur growing up was triceratops.
+Josh and Sean are going to the pub tonight. Logan would like to meet some girls.
+Indiana left his phone at Liam's place. He's using it right now.
+Claire is looking for a wedding dress. Maria and Nicole advise her to order it.
+Victor has taken over Chris's company. Chris is still working as Director. Victor sold off the office and accommodated them in his office. David's business is good but slow. He expects it to get better by the end of the year.
+Patricia sends Florence and Elle a fair-trade product. Elle will look into it.
+Ethan didn't attend the part last night because he was in Los Angeles. Ethan will be back in 3 or 2 days. Abigail and Ethan will meet soon.
+Stan is going to take her to Pat&Gill's today.
+Abby met Miro yesterday at the party and he told her the story of his father coming from Albania to the US in the early 1990s illegally. Miro speaks only Albanian with his parents who are from the seacoast.
+Julie is home alone and scared after watching a Japanese horror movie. Paula will come over to Julie's to have a sleepover. Rose will bring cookies for the cocoa.
+Lucy's daughter has just turned 15. Lucy doesn't know what to do with it.
+Dan, Tim, Chris and Martin are going out on Saturday at 8. Dan needs to be home at 2 and ready to drive on Sunday noon. Tom is not going.
+Casey did her nails herself and it took her 4 hours. Amelia and Kristen want her to do their nails too.
+Sharol forgot about the sociology assignment that is due tomorrow. Kate reminded him about it.
+Jamie was at school today with a fever and cough. Jack is sick again. Half of the class is sick. The school trip is off.
+Tim hasn't seen his mother for the day. She's with her daughter Grace.
+Caroline's boyfriend's mother doesn't like her. Caroline is his first girlfriend and she's jelous. Caroline's boyfriend is 26 and lives at home with mummy and gramma.
+Vincent broke his lamp with his bare hand while playing with his cat. He ordered a new one and it should be ready on Tuesday.
+Nestor wants to buy a new laptop on Black Friday. Olaf sends him a link to a website where people upload photos of the same product and its price 2 weeks before Black Friday and during the promotion. Nestor is going to the mall and starting investigation tomorrow.
+Phil and Vic prefer Facebook to Twitter. Vic used to have an account on Twitter, but now he prefers Facebook.
+Amanda, Peter and Dan have seen a guy with dreads.
+James will pick up the car after work tomorrow and pay for it. Sue will transfer the money in.
+Jess is stuck in a traffic jam in West Bronx.
+Dima's laptop is broken and he has to deliver a translation tomorrow at 9. Nada lent her laptop to her brother, but she's taken two days off so Dima can borrow it. Dima will pick it up in an hour.
+Kelly and Betty went to the pub at 2 am. They met more people from school. He was with someone else. Kelly told him a few words.
+Adele will come for Easter on Friday. Anne will invite Louise. Adele will bring eggs.
+Peggy's laptop needs to be repaired. It might be cheaper to buy a new one. Melody recommends the mac model that she has.
+Jerry is coming home in 40 minutes. Janet's day was ok, but her boss is a pain in the ass sometimes.
+Mark, Anna, George, Julia and Anna are going on a self-organised tour. They are going to choose a 5* hotel.
+Stanley can't go for the weekend with Del because of work. She accused him of having an affair. He will talk to her when she's back. Alison disappeared from all the media and won't answer her phone. The analysis of tasks is not done yet. Stanley will start working on the Lidem project today.
+Kimberly left the cafe yesterday without her umbrella. It was a pinkish-blue one with a flower motive. Kimberly got it as a present from her mother a few years ago. Laura suggests calling the cafe.
+Catherine applied for an accounting position at Pandora. She will have an interview on Monday.
+Fiona is going to the doctor tomorrow at 8 a.m. Anna will go with her.
+Dan wanted to wash his hands but the pipe under the wash basin exploded. Andrea will write to the owner and Dan will do it himself.
+Claire, Kim and Linda are eating curry.
+Matt feels his homestay parents don't treat him well. They take Carlos for subway instead of him. He stays at home too much and they have to pay more for electricity.
+Ann thanks Katie for hosting Tim on Monday evening and for dropping him at the railway station next morning. Katie and Ann spent a week end together 20 years ago in Saint Fargeau. Katie will send Ann's son a text to tell him where Katie wants to pick him up tomorrow.
+Sharon is 19 and lives with her parents. Her mother is angry and Sharon is grounded. Ahmed wants Sharon to move in with him. Sharon's parents are stupid.
+Rob is not sure if he's getting dumber or this is how it feels like to get older. Tom thinks Rob should get a girlfriend.
+Mike will get a refill for the hand sanitizer by the restrooms.
+Cheryl had an argument with her mom and she kicked her out. She doesn't have to move until the end of the year.
+David is landing at 17:30 at Sevilla. Victor will pick him up from the airport.
+Ann will pay 200 dollars for the laptop. Josh has a bag and a small usb mouse. Ann will pick the laptop up.
+Sara will do the washing up when she gets back from the cinema with Jack.
+Gary is driving for Uber. Ellie told him it was a terrible idea. Gary is having a lot of fun. Ellie doesn't like Gary being around new people.
+Kristi will get 20% discount coupon for new trainers from Leah. Leah will get some accumulated money for the shopping next time.
+Steve will call Sue when he gets something important.
+Andre and Megan are shocked about the bear attack on the zoo.
+Mick didn't get the confirmation from AES yet. Barbara did. Mick will call them.
+Alan wants to know why they doubled the costs in the line "other expenses" compared to last year. Allison explains it was because their boss had to come back from Japan for the convention.
+Liam and Nate will meet in 15 minutes.
+Duncan wishes Carl all the best in this year's championship. Duncan and Carl's cousin will be watching their youngest cousin sweep away the title. Carl has reserved a place in the VIp.
+Dinny wants Terry to take his dog away before he comes.
+Anastasia and Darrell have their new school photos taken in less than a minute. Anastasia needed a new one for her school ID.
+Kim is going to Seoul in April with Jane, who will be their tour guide.
+Aubrianna's friend's father died because of malaria in kongo.
+Josh lost his new sneakers last Tuesday. He thought he left them in the gym, but they were not found. He will try to check the swimming pool.
+It's Valentine's Day. There are vendors selling roses on the street. Coffee shops are decorated with heart-shaped balloons. Aria will come to Warsaw as soon as she quits work. Bella will probably go to Korea.
+Sutter and Wheeler can't go to the ball game tonight. The pitch is booked at 8, so they need to start earlier.
+Daina needs to put on her make up for about an hour.
+Alfred and Viola are getting married. Viola has some organizing to do before the wedding. Carmen will help Alfred on Friday night.
+Madeline and Alex had an argument today. They are going for a beer in 8 hours.
+Betty has been busy. She will call Grandpa from time to time.
+Whitney and William are going to have spaghetti alla vongole for dinner. William will cook pasta, garlic golden, wine and clams. He will add pasta as soon as the clams open.
+Maria, Martha, Alexander, Lawrence and Sarah are going to IMF lecture tomorrow at 17:15.
+Molly has a free ticket to the Muse concert in Cracow. Hannah and Anna don't like Muse.
+Tabby has 2 exams next week. Laura passed all her exams except for one. Tabby will come to Daisy's party on Saturday.
+Becky's cat Coco is sitting on Becky's lap purring. It took Joel and Trent 2 days to win her over. She scratches the couch from time to time. Joel suggests hiss or clap to get her to stop.
+Sosie will be at Kyra's flat in 5 minutes.
+Ronnie lives in a city with high awareness of environmental issues. Ronnie uses three different bins: compost, recycle and trash. Ronnie was one of the cities that banned plastic bags.
+Tina's phone is dying, so she can't call Adam. She will call him tomorrow if it's not too late.
+Natalie is pregnant. Dave is the father.
+Nick will bring lunch for Steve. Steve doesn't want chicken.
+Gemma wants to invite Timmy and his date to Lona and Michelle's wedding.
+Millie is sick and won't come today.
+Daisy wants Lisa to be back home before 11 pm.
+Sophie's bus is leaving in 3 minutes. Tina's almost there and she's already dressed.
+William went to collect the quinces from Noah's terrace. Sophie will talk to Frank and maybe to the twins too and go back to Noah asap. The twins will be on their way from Notts tomorrow afternoon and passing Windfield.
+Harry is going to Ikea. He will buy a white table cloth, two medium size wardrobe organizers, one wooden spatula, three bottle cleaners, a Daim's frozen cake and a bag of meatballs.
+Cindy is sad. Ellie tries to cheer her up.
+Nadia and Jannet had fun yesterday. They will go to the disco next time.
+Mark wants to drive his new car. Jeff and Mark will bet $100 that Mark will get to drive the car first.
+Ann, Sue and Julie are going to celebrate their success tonight.
+Kathy's aunt is getting a haircut today. Kathy is also going to get her hair cut. Olivia thinks Kathy's hair looks nice.
+Mr. Benson is in Peru discussing a contract with a new client. He wants to discuss his work with Claudia, Andy and Mark.
+Den's mother cried over the TV program with Phil and Holly this morning. Jane will invite her for tea on Friday and bring fish and chips home after work.
+Ludo is in room 112 with Hugo and Charles in class 3 at school.
+Phoebe will open her door and pay the delivery guy.
+Max's sister is studying in China. She speaks Chinese. Shanghai has 25 million inhabitants.
+Russ will take a look at the report David sent him yesterday. He should be done with it by midday. David will answer some emails.
+Catherine and her family are going to visit uncle Steve. Catherine wants Ben to join them. Ben doesn't want to go because he doesn't like family visits.
+Kaya is looking for Clay in the Library. Clay is in the class room.
+Sean won't be able to take the car to the carwash as he has to finish his report first. He and Alice will go there tomorrow.
+Bert is getting home around 8-ish. Julia and the kids will wait for him with dinner.
+Steve's new dishwasher has been installed. His mum is pleased with it.
+Harvey and Michelle are waiting for an update. It installs bugs on Michelle's computer.
+Bill and Joy miss each other. Joy is coming back on Thursday.
+Cafe Kohaku near Covent Garden is closed. Julia wanted to take her cousin there, but the place was empty. Julia and her cousin went to the Lilly's instead.
+Olivia needs to do her accounts and upload some videos to YouTube. She doesn't have time to do post-production.
+Emily broke one of Linda's green tea cups when she was cleaning the cupboards in the dining room. She will take out the whole green set.
+Tom and Camilla are going to Dublin for 2 days this weekend.
+Sandra is getting better every day. Stella wants to take Sandra to the cinema. Sandra would like to watch an action movie. Stella will do some research in her friends' midst.
+Harley and Ruby are shocked by the divorce filing of a cheater who cheated on his wife. She's taking him to the cleaners with monthly settlement, half his pension, etc.
+Ken is stressed because of work, fighting with Brad and too much going on at mom's. Ken is going to see the grandkids on Sunday at the zoo this weekend.
+Titus and Julius are going to watch the derby match between Manchester City and Manchester United.
+Dexter misses Addisyn but she doesn't love him anymore.
+Jason was absent today. He had a dental appointment.
+Don has a meeting with management board today at 2 pm in the conference room. Catering will bring some tea, coffee and snacks. Andy didn't read the agenda. Cindy has got the plane tickets and booked the hotel. Don will get a cab to the airport.
+Samuel is in a joint in Laos. He ordered mushroom pizza. The owner bribed the police.
+Mike wants to go on holiday to Egypt or Croatia.
+Jasmine and Paola love Charlie Puth's new song and Galway Girl.
+Sharon will have her roots done by Jaz on Sunday at 2.30.
+Pete is coming home for lunch in 20 minutes.
+Kas will check his schedule with work to see if he can tidy up Laura's dreads for her this weekend.
+Jill can't do more than 3-4 activities per day for 40 or maybe 35 hours.
+Amelia recommends an art exhibition that opens tomorrow. James and Mia are going to see it with Amelia. They will go to the exhibition and to the cinema. After the exhibition, they will go back to James' place and hang out.
+Mariana, Rita and Chae-yeong want to know if the readings for the next session of Stephen's seminar are in the print shop. Rita will go there tomorrow morning and let them know if they are available.
+Ost bought a garage place in Belgrade. He intends to rent it out and do the restitution of his money. The return on investment is much higher than if he gave money under term savings in the Bank.
+Hania has been on the road for 3 hours and the next station is in Poraj. Julia will pick Hania up when she passes Żyrardów.
+Kaylee is blocking Gavin because he annoys her.
+Lara is coming to Marika today.
+Mazie and her girls are having a drink tonight. Lee can't stand some of Mazie's friends, especially OIC Sheryl. Lee spilled a drink on her.
+Erin baked something delicious. Zachary is busy cleaning the flat.
+Joseph had three job interviews in two days. The first two were ok, they seemed satisfied with his résumé. The third one was ok, but the woman didn't like him. Joseph wants to be a concierge.
+Graham will send Sue some dates for weekends in the Romford area. Louise wants Graham to focus on motorways this time.
+John plays World of Warcraft. Brett's cousin met his wife there. Andrew's favourite genre is RPGs.
+Rael hates her job. She doesn't have time to eat her lunch and she doesn't like her manager. She's considering quitting and looking for a new job. Zach advises her to start working in IT as a software tester.
+Susan went to a rollerskating disco with her date. Jill is jealous.
+Pete and Joe are going to watch Deadpool 2 tonight.
+Euodia doesn't know what Tiktok is. It's an application that allows you to take videos and edit them with music and special effects and share them on YouTube or just with your friends.
+Hugh has just given birth to a son.
+Nathalie, Anthony and Jacob are going to Greece for a holiday in August. They need to be back by August 10th. Nathalie's sister is getting married.
+Maria and Lori were supposed to meet at Prudential, but there is a traffic jam in Copley. Lori will be there in 5 minutes.
+Jay is a pathological liar. He lives in a studio apartment in the outskirts of town.
+Telly and Ally are unsure about going to Luke's New Year's party. Chuck suggests Bernie's party, which is open to the public. Telly will check it out.
+Karen passed her driving test.
+Gill needs a new peeling. Bunny suggests he can make his own peeling using coffee, seeds and oil.
+Ryan is visiting his family in Manchester. Chris stayed at home with Ann for the first time.
+Bruce's crowdfunding campaign has reached over 6132 dollars.
+Liam will pick up Kane at 8.
+Kate had a fight with Chris. She doesn't want to be friends with him anymore because he keeps saying things that make her angry. He was an immigrant once and he thinks that Mexican children are worse and should be kept away from the US.
+Celine and Mark went on skates for the first time.
+Sarah and Lia are going back home for Passover. Sarah bought the tickets yesterday for 500 quid. Lia's family wants her to come but the tickets are expensive and she has a lot of work. Lia will talk to her family later. Sarah is flying back on the 28th.
+Gene sent a package to Jack on Friday. Jack hasn't received it yet. Gene sends him the tracking number.
+Miranda wants to cancel tomorrow's meeting with Stephanie because she has to work 20 hours a day.
+Blake will wait for Clara and Jenny on the platform at fabro-ficule.
+Raymond will have a regular cheese and pepperoni pizza and some pesto pennes pasta. Charlotte will come over in 10 minutes and bring wine.
+Zack and Dwayne like the new Jersey Shore season. Dwayne is going to watch it and let Zack know what he thinks.
+Will is standing in a long line at the post office because he wants to send a traditional letter. Chris tries to cheer him up.
+Serena and Ella went to the new Cork club last weekend. It was empty.
+Margaret and Molly are hesitating whether to go to Sweden for a week in January. Kai advises them to stay in Stockholm and visit the Vasa Museum.
+Avril is going mushroom picking and Frank will come with her to see horse racing at the weekend.
+Xander really wants to go to Multisports this week. Mair will pick him up at half 10 tomorrow.
+Ethan went to the gym every day this week. Ray and Ethan will meet at 8 pm at Ray's place. Sam will pick up the kids.
+Diana is going to a hip-hop workshop. Frann will join her. There is a form to fill out. They will meet in a week.
+Pam lost her iphone when she was paying at the shop. Pam talked to every single store but nothing. Pam has had the phone for half a year. There is an option to display something on the screen. Pam will check it out.
+A guy got beaten and mugged on campus. There will be an official statement and an article in the paper. The assailant had a mask on. The victim is in the hospital, but he'll be fine.
+Nathan and Deborah are going on a trip tomorrow. Nathan is seeing the dentist after work. Deborah will pick up the girls from school and they will meet at home for a quick bite. Nathan will buy syrup for travel sickness on his way home. Nathan and Deborah will ride bicycles to the cliff where they were last year.
+Casper, Alexander and Igor are not going for tomorrow's classes with Mr Linda. They will meet near the university and they will work something out.
+Javier is looking for a tattoo parlour with English speaking employees. Judie's girlfriend had a Warsaw ink tattoo done for 1000. Javier wants to go back to Colombia to get a tattoo.
+Sam and Jessica are coming to stay at Michael's hotel on the 15th of August at 2 p.m.
+Marsha, John, Cynthia, Mohammad and Gavin are going to spend a week on the beach in Nosy Be in Madagascar. John found a nice hotel there. It's expensive but it's still cheaper than hotels on the mainland.
+Cyprien was born in Jarrow and now lives in London. He was educated in Loughborouogh. Cyprien comes from Planet Earth.
+Joanna needs to get the coffie stains out of her ecru dress. Ethel advises her to leave it at the dry-cleaner's. There is a cheap one at Jagiellonska 3.
+Charlie doesn't want to have a pizza with Anna tonight, because he's still upset about the things that happened.
+Kris is cold and doesn't want to go anywhere. Jason has been running around the city all day in the cold. Nadine's clinic is getting lots of sick patients.
+Leticia lost her wallet. She will call the bank and block her account. She doesn't have a lot of money in the wallet.
+Paula hasn't got the paper from the office yet. The deadline for the application is Friday at noon.
+Ben and Steven will have pizza at Marco's tonight.
+Daniel took Terence's money. Terence has just found it.
+Lucy will have to throw the garbage out.
+Willy wants to borrow Vinny's red Mustang. Vinny and Willy will carpool some days a week.
+Lindsey has just finished her class and wants to go for another one. She asked another girl to put her name on the attendance list instead of her.
+Dory's friend is coming over the day after tomorrow. The friend will stay for around a week. Jason and Lucy have been working on the movie for 2 months. Now they need to produce a video.
+Jared used to go out with Michelle's best friend, Kelly. Jared wants to ask Kelly out.
+Dodson, Trish and Winslow are thinking of going to the seaside for winter break. Reeve, Booker and Slow don't know what to do.
+Zayna and Alex will meet for a drink tonight at 8 pm at Zayna's place.
+Grace didn't get to talk to Audrey at the party last night. Grace is graduating soon and she will apply for grad school. Grace has also thought about taking a year off.
+Monica sends Natalie the recipe for her famous cheesecake.
+Ethan will give Dixie Jason's phone number in a minute.
+Amanda watched parks and rec. She didn't like the actress who plays the main character. She will give the show another try.
+Bob has bought a game and wants to play it with Harry. Harry has no money for such a game as he has a broken car and a bad job.
+Randal got everything except the nail polish. The shop assistant is looking at Randal weird.
+Pat is not a soccer fan. He likes football, baseball and hockey. He used to like basketball too, but he doesn't play much now. Pat and Mike want to meet up one day.
+Nate and Julie are overbooked for the first day dinner. Nate has to create a new file and feed the data into the tables himself.
+Farrah shared her fossil collection with Enrique's 4th grade class. They loved it. Enrique wants Farrah to come back and share her collection with them again. Enrique will give Farrah's name and number to the teacher.
+Zoey and Thomas are in the tropics. It's cold there. They had a walk around the summit of Belchen on Sunday.
+Trinny, Susannah and Linda are meeting at the main entrance at 6 pm.
+Emma and Daniel are going to Amiens tomorrow. They will meet at Emma's place at 9 am.
+There is a 10% discount code (pawesome10) for new customers when they checkout at the pet shop. Breann and Dianne will pick the colors.
+Hugh will make the pizza base and prepare everything earlier, then stick it in the oven.
+The next ASEEES conference takes place in San Francisco. Chloe, James and Chloes are disappointed that it won't be in Hawaii.
+Finn's package has left the warehouse and will be delivered to him tomorrow.
+Rhonda will send the content for the November email blast to Precious.
+Derek McCarthy needs an Android cable for an hour. Tommy is in Poland but can call his wife and she will give him one. It will be 8:15 pm. Derek McCarthy will put it in GPS and start driving.
+Judy will feed Derek's animals on Friday and Saturday. Derek will give Judy his keys on Thursday.
+Laura, Kelsey, Oona and Sid are going to see "Aquaman" on Thursday at 8:10. Oona will buy the tickets.
+Rob, Greg, Will, Anna and Anna are going to start a challenge to get off the couch and do 30 minutes of exercise every day.
+Bennett and Cynthia will meet in a new hipster bistro.
+Lorenzo and Will are in a room with a view on the Duomo in Tuscany. Will is on the train in Arezzo and Amanda is still on the highway. Lorenzo has just arrived and will take the keys to the room.
+Walker will come with his Xbox console to play games all night.
+Laura's mother passed away this morning. Anne and Kristian want to spend more time with Laura now.
+Keith and Adam miss going to the cafes by the river. They want to re-build them, but the cost is too high.
+Ana, Carlton and Katy are going to see a film by Lola Arias at Ana's place at 7 pm on Saturday. Ana invites Carlton to join them.
+John sends Henry a picture of Bristol Stool Scale. Henry had a nice poop this morning. Henry never really is constipated.
+Patricia and Mary are going to Japan in a week. They are scared about the long flight, earth-quakes and tsunamis. James reassures them that nothing will happen.
+Linda won't be able to do any gardening before leaving, so Mika offers her plants for her garden.
+Drade's brother got out of the group chatting room because he said something wrong. Drade will apologize and send an invitation to him.
+Kate broke her arm and they're sending her to the hospital. Greg advises her to call Linda or ask someone at the reception if their medical insurance covers hospital costs.
+Charlie's sister has just passed her last exam on her university. Frank will go out with Charlie and his sister tonight.
+Clara is at the gym and won't be back home before 7. Bella will come over after 7:30 to have a drink with Clara. Clara will fix a snack and Bella will bring the wine. Clara's drive is taken by her camper at the moment.
+Jose, Ricky and Amanda wish each other merry Christmas and a happy new year. They are looking forward to the summer and 2019.
+Susan and Rob will have dinner together tomorrow. Susan will cook something special.
+Dominique and Denise are going to have a test tomorrow.
+Steph wants to decorate the room with copper lamps and copper hangers. She doesn't know where to get them.
+Peter needs to talk to Anna, but she's at work now. Anna will call Peter in 20 minutes.
+Jesse broke his razor and wants to borrow it from Stig.
+Patrick hasn't picked up Matt's calls. Mary gives him Patrick's phone number: +44 7700 900077.
+Sam came back from work. Chiara's dad is in hospital. Yvonne is dating an Argentinian.
+Thomas will buy butter on his way home. Jack is making mushroom soup.
+Debbie will bring Helen's laptop to work as she forgot to take it. Helen has a presentation today.
+Jessica got a plant for her birthday. She doesn't know the name of the plant, so she can't look up how to care for it. Boston looked it up on Google Images.
+John lost his job in Germany. His team got liquidated and he was the only one who got an offer from the company to be relocated back to London, but he didn't accept it. He got a better offer from a different IT company in London. Amber will have to look for a new flat. John and Annie planned to stay in Germany for at least 5 years. Erin will be renting their place until they return from Germany.
+Vicky, Ludovica, Greg, Audrey, Michelle and Ryan are meeting at Fratelli's at 7.30 pm. Marty and kids are bringing Audrey over in 10 minutes.
+Kaylin and Amir are laughing at what appears when you type in Cynthia. Kaylin has set three alarms for tomorrow.
+Lois couldn't get onto her aacount. She created it when she was 10. Her sister was in town the other day and she was grounded for the month.
+Natacha will pick Charles up at Vesinet at 5:30 pm.
+Simon was on the phone and didn't hear Helen calling him. Simon will fetch some tissues for Helen.
+Shelly and Tom haven't seen such weather in years. They went hiking in the mountains a couple of years ago. They rented a cabin in the wild for a weekend away.
+Johny wants Lucy to date him, but she turns him down. Lucy will go to the gig with Maggie and her friends. Maggie and Lucy will meet at 6 pm at Lucy's to pamper themselves before the gig.
+Rose and Jake are going to buy Christmas gifts for everybody tomorrow.
+Jake used to think minimalism is total bullshit. Jake thinks it's a good idea to buy things that will serve you longer, but it's difficult to be mindful about everything you buy.
+Albert has just passed his 4th driving exam.
+Jaya hasn't seen her mother in the club for almost 4 months. Ravi's mother has been suffering from arthritis for almost 5 years. The doctor has asked her to restrict movement. She is abiding by the doctor's advice.
+Lynn thinks it's not worth it to have sex with some old wrinkled guy to pay the bills. Steviee, Wilbur, Diana, Kellene and Justin don't think it's true, because sugar babies don't sleep with their sugar daddies.
+Alice has had a terrible flu. She hasn't taken the vaccine. She's been home for 10 days.
+Sandra left Millas present at Marco's place yesterday. Marco will bring it over.
+Mum will wrap something up for Steve.
+Zariah is in general ok, but she has a big pain in her back.
+Hannah has to get up early for work tomorrow. She has plans for tomorrow evening. James will pick her up at 8 on Saturday.
+Rachel and Caron will meet tonight for a drink at Red Lion at 8.
+Sara wants Victor to help with the event she's organizing this Saturday, but he's busy.
+Wendy has grown prettier since she came from Houston. Dave wants to hit on her, but Mike warns him to stay off as Jerry is her lover.
+George will call Patricia in an hour.
+Mario has landed in every airport in Europe today. He is waiting in Luxembourg now.
+Lena and Brian don't want to do the homework from the new professor. They will see each other tomorrow at philosophy class.
+Elvina and Averil are going to the local theatre. Booth was there the other day.
+Jair is busy. Callum is a little sorry.
+Jacob will reach the parking lot in 10 minutes.
+Molly met up with Chuck on Friday. Chuck wanted to take pictures but Molly told him no and he made up a story.
+Rita loves Borns' new album, God Save Our Young Blood. Rita is also pumped about Florence's new single, which is out tomorrow.
+Gloria is too poor for her lifestyle. Gloria cooked sushi and tiger prawn korma. Gloria's therapy is expensive.
+Haley found a photo of Bella when she was a kitten. Bella is now middle-aged.
+This Christmas at Wall Street was the worst since the end of the 19th century. 2019 should be calm, but the global economy will get weaker. 2020 may be much worse.
+Alexa asked Ethan to insult Hunter. Alexa was jealous to see Hunter with Ethan. Alexa and Hunter will talk about it tomorrow.
+Ann has extra math classes. Ann will be home at 7.
+Lorenna can't come to the party tomorrow because she needs to take Emma to the doctor. Emma is sleeping now.
+Iga planned a weekend getaway with her boyfriend, but they had to cancel because he couldn't talk his group into changing the date of the presentation. They haven't been sitting together since Monday.
+Samuel is from Telugu, a language spoken in South east India with nearly 90 million speakers. Teluguland has 23 provinces and many people earn less than a hundred dollars a month. Samuel is 35. Tim is 55.
+Jen wants pear yogurt. If they don't have pear, she doesn't want any other flavour.
+Eve, Charlie and Nicole are meeting at the entrance.
+Jenkin's spirit animal is a dolphin. Jenkin will bring Sophie a pack of cards tomorrow.
+Daisy is sending Scarlett her RGS application right now.
+Christie and Katie are tired after the party.
+Sam and Carla will meet in the afternoon at the cafe in Meanwood.
+Lily needs to rent a pop corn machine for her office Christmas party. Daniel will check if he knows someone who rents them.
+Louis is looking for something to buy Lilly and Stephen for the wedding.
+Chris tried jogging today for the first time in a while on medication.
+Eric thinks the second season of Punisher is better than the first one. He also thinks Netflix should have given Jigsaw more scars. Netflix discontinued Daredevil.
+Geri and Hilary will go shopping together tomorrow after work. They will buy some shoes and go for frozen yogurt.
+Top management is coming from France next week. Jacob and Alex got an invitation via Outlook to the meeting.
+Joana will bring Dixit and carcassonne to Sandy.
+Jenny, Jeremy and Joan are going to the concert on Saturday. The venue is 8th Avenue in Barcelona.
+John and Matt have practice today.
+George and Blake's men are coming.
+Steve bought the new Dream Theater album. Rob has it on his desk ready for the first listening.
+Martin will buy two milks for Alex in a couple of hours.
+Hansel will tell his sister not to text Jeremih.
+Joy sends Peter the link to her beauty shop.
+Josh spent New Year's Eve with his friends at his place. Emma went to the seaside and ended up on the beach for midnight.
+Andy will be working late until 4. Sue will be there by 8.
+Shari and Stewart can't wait to vote for someone else, because they don't want to go another 4 years with a Democrat.
+Lydia found out from Camila that she is engaged to a man she met on Facebook. They work in the same company. She's trying to ignore him, but she doesn't want it to be awkward.
+Daria got a new job at a law firm.
+Sarah wanted to take time off to spend time with her family, but she is too low on the totem pole for seniority reasons. Boris will give her first choice of dates the week after. Sarah will amend her request for the following week, Monday through Wednesday.
+Blair and Chuck are meeting the wedding planner at Nonna Rita's. Chuck wants to order their seafood tagliatelle.
+Alan sent an email to Ruth, but she didn't reply. Now he's sending it again. Ruth has just got it and didn't have trouble opening the attachment.
+Oscar and Payne will meet for a coffee at Tristano's in half an hour.
+Frank and Hope love each other.
+Gina has painted a parrot yesterday. Luke likes the quality of the file.
+Tina and Steve will meet in the car park after work to do some shopping together.
+Rudi and Henrietta are shocked by what Donald Trump said about a congresswoman.
+Luis and Cole are in the same room. Luis wants Cole to pass him his pillow.
+Daniel passed his driving license exam.
+Samuel Anderson and Katherine Jackson won't come to the individual meetings tomorrow. They will meet in Andrew Simmons' office in room 104.
+Rosie is not good today. Tanya was worried about her.
+Veronica doesn't speak French. Ty will need a translator.
+Emily is waiting to see her doctor and a nun and a blind crazy man are waiting with her.
+Lisa, Mary and Sarah are going to take him to the aquarium. Frank will help them transport it.
+Conor is out with his college friends. He will bring Mario a bucket of fries from KFC.
+Ditty came back last night. Inga collected a parcel for Ditty just before Christmas. Hans is away in the afternoon. Ditty will collect the parcel around 6 pm.
+Huddersfield beat Chelsea 2-0. Jacob and Mason didn't watch the game. Damian is happy for the team.
+Jay will lend Joe some money to buy tickets for the concert in Kenya. He has convinced Ruth and Paulette to accompany him.
+Robyn drank too much last night. Samantha is worried about Robyn's eyes and behaviour.
+Aaron has a connecting flight in Cairo and might leave the airport for a few hours to pass the time.
+Gino is not sure if he should wear white shirt, black trousers, brown shoes or blue trousers. Renee advises him to wear blue trousers and white shirt.
+James is driving to Richard's place. Richard will be there at 6:15.
+Caleb sent Ella a photo of Maya dressed as a mouse in a school play.
+Javier reminds Marco to sign the attendance form when he arrives.
+Josh will pick up Michelle at 7 tomorrow to go to the movies.
+Yaz and Tania are going to meet in a pub on Friday at 8 o'clock. Yaz has A Levels and getting into Exeter University. Tania is moving to Manchester in 4 months.
+Anna thinks history makes no sense. She thinks people get idealistic and develop utopian concepts of how the world should look like, which makes them miserable when they face reality. Jerry likes dark humour.
+Jacks played on the Bulls Eye poker platform and made a few bucks. Robin is trying to read up on the game. Jacks sends Robin links to some good sites. Robin will take a look.
+Sergio prepared a speech for Ulrich's wedding. He will talk about how Ulrich has been a great friend over the years. Sergio is nervous about giving the speech.
+Edward, Kate and Lauren are going on a business trip tomorrow. They are going to an expo where they have to pretend to be nice.
+Robert wants to grab a coffee with Gabriel. Gabriel quit the office about a month ago. Gabriel is at home looking into what he's doing next.
+Susan's presentation was a disaster. Becky has a fever. Tom will pick her up and take her to his mother's house.
+Noah, Leo and Ethan are going to see Solstafir on Wednesday 21st at 21.11. Noah might have to stay late at work.
+Marleen is at Kaiser's looking for a present for Rita. Barry doesn't have any ideas for her. Marleen and Barry decide to split the cost 50/50.
+Johnatan, Darren and Lucas will meet for a beer in the evening.
+The cake for Zandra's daughter's birthday party is still not ready. Tricia will send Erwin to get it by bike as the party starts at Tricia's tomorrow. Zandra has to make decorations for the party and take care of the food and outside attractions.
+Laura didn't get any replies from Sarah. Laura is on an island called Linate. Laura and Sarah are staying at the same hotel.
+Adam is going to the exam in 10 minutes. Dave and others are nervous but they believe in him.
+Paul will be home later than he thought. Paul will call Lena in 15 minutes to tell her what happened.
+Bob and Nigel like Felix Laband. Nigel went to the concert last night.
+Bradley, Jill and Julia are sharing a video of a cat on the pitch at Goodison.
+Ewan graduated from college. Uncle Jayson congratulates him.
+Daniel, Michael, Brian and Matt are going to enter Bosnia-Herzegovina without a passport.
+Ross and Chandler are going to karaoke tonight. Ross will sing George Michael. Chandler will record everything.
+Poppy and Harry prefer to spend the night in Lisbon. Poppy doesn't like parties as they make her tired. Harry prefers sightseeing.
+Gyle is on his way home to see what happened yesterday.
+Kate and Regina had a good feedback from their presentation. Three people came to listen to them.
+Barbara is home already. Zac is on his way. Sean will come over and stay overnight.
+Kyle is working for his Uncle Kev at the building site. Quinn has GCSES. Quinn hates school and he sucks at exams. Quinn will see Kyle outside the club at 6. Kyle will get some vodka and cigarettes for Quinn.
+Dick and Frank are going to see the apt. in building 32/3 that Dick wants to buy. Frank has a contractor that does everything, and he's dirt cheap. Dick will put 10% of his money as a down payment. Dick and Frank will meet in 30 minutes. Frank will bring a measure.
+Mia and Steven will meet at 8 for Chinese food before the movie at 9 pm.
+Marshall can't go out tonight because he has no money. Lilly will watch Netflix with him.
+James is fired from the team. He's angry with the coach.
+Stu's IT friend, Alex, downloaded Open Office and other programs and put them on a CD without checking. Priscilla bought the software online.
+Rita needs information on Helen's client Salvage Industries. They are into waste disposal. Helen will double check if they have no PR problems.
+Ginger needs some sugar. Phylis is baking a pie.
+Robert is with his kids now, so he can't meet Anthony for a beer. Anthony will go out with Andrew in the evening.
+Jill is bored and needs to find a job. Nate will call her when he gets off work.
+Jake pulled a TOTW this year, his first this year. He will try him in one or two matches, but he's not a good fit for his squads. He's going to sell it and buy someone that fits.
+Victoria and Rosemary are going to record the drums this weekend. Rosemary doesn't have a working laptop. Victoria has a tablet with 2gb ram, but it's running windows 10. They need to borrow a laptop.
+Jordan got a Thomas the Tank Engine birthday card and £20 from his Nan Cass.
+Jane will be 10 minutes late. Alex will be waiting for her by the left entrance. Jane took the file with the xerox copies.
+Ken is depressed and stressed today. He had a bad day yesterday.
+Phil found Deana's sunglasses in the empty place above the radio. They don't belong to Deana, but Phil will look after them.
+Alice's dad is coming over for a month to decorate Jo's place. Kim and Alice will meet on Friday after 8 pm.
+Kelly, Mickey, Jessica and Ollie want to know what is the scariest place Jessica has been to. Kelly picks Palermo in Italy. Jessica tells them about the Capuchin Catacombs with 8000 corpses.
+Maria can't wait to go part-time at the call centre next year, but she won't be able to do it for a year. Spencer works 16 fixed hours at the cafe and the rest of the week he works on his illustrations. He gets around £1000 of work a month before commission and tax. He spends a lot on rent and bills.
+Tim is planning to invite a few people from work over for a gaming evening. He consults Joe, who ran the local club, for tips on how to organize a newbie gaming evening and what games to bring.
+Richard and Anne have a project due on 15th of December. Anne and Richard will meet at Starbucks after 3 pm. Holy is out of town until Monday.
+Gurdun is not sure if he will be back at the uni tomorrow, but he hopes Wednesday. Gurdun's feeling a bit weak, but his headache and muscle pain have gone. Russ had a flu three months ago. Russ' team won the last match.
+Leo shares a funny video with Charlie and Oliver. Charlie has mixed feelings about it.
+Mummy and Thessalia wish Thess and Mike a happy Christmas.
+JP won't play with Samara because he has to go to work.
+Michael can't make it today. He can't leave the office before 8 pm. He will call Tom tomorrow.
+Kevin will buy Dan a sandwich on his way to work.
+Berlin has put concrete blocks around Christmas fair, Belgium has soldiers running armed around cities and Paris has mass demonstrations and car arsons happening all over the city. Poland is one of the last countries unspoilt by uncontrolled migration and terrorism. Poland has a chance to develop in fast pace and at the same time has a position to avoid all the mistakes other western powers made.
+Tilly had a detention. She will be home in 40 minutes. Sam will call her when he is home.
+Gloria and Mell are going to have a BBQ at Mell's place this Saturday. Gloria will prepare the food and bring the drinks. Mell will show her some ideas about extending the terrace. Mell's sister has moved to Scotland.
+Whitney is planning to take Hailey to I-max cinemas the day Aqua man is being released. Shadrack and his girlfriend will be accompanying them.
+Jacob got a punchbag and Jenny got training shoes for Christmas. George got a cooking pot from his wife.
+Lincoln broke Hudson's toilet seat. Hudson will try to replace it with a new one and let Lincoln know if it works.
+Katherine will bring her around 11. Kayla finishes at 11.
+Lorena got a new desk and it comes with assembly instructions. Lorena is illiterate when it comes to instructions. Martin will help Lorena tomorrow. She should be home by 6.
+Everett gave Amy his friend Ralph's phone number.
+Ross has to work for 3 hours tonight. Ross doesn't want to disturb Diane, because Ross's career depends on it.
+Ed thinks sex is for married people only. Chris, Lor, Atnee, Jessica and Matt are against it.
+Cristina and Gaya will meet at Gaya's studio next week to discuss the shoot.
+Bon Jovi are coming to Warsaw next July. Matt, Phil and Tony want to go. The cheapest tickets start from pln 250. The tickets may be sold out soon.
+Dan divided the food from the BBQ equally. Gerardo, Eric and Gery cooked their own chicken and asparagus. There were no leftovers for Sara.
+Camila and Harper will buy a bottle of wine, take-away and stay in for the evening. They will watch Ugly Truth.
+May, Michael, Vanessa and Peter are on their way to Harry's birthday party. Peter is stuck in a traffic jam due to an accident. Half of the guests is already here. Harry will be late, he's in the same traffic as Peter.
+Callan's Samsung S8 overheats and it takes a while for it to restart again. Callan is going to the store to have it checked out.
+Mike is in London. Jake is happy for him.
+Andrea can't come to work today as she needs to take her sick son to the doctor. Patrick will take care of him for the next couple of days.
+Phil is in the shop. He couldn't find a parking place, so he's standing in a huge queue. Nancy will make an apple pie. Phil will be home in an hour.
+Bryan's manager will send the payment to Piper tonight. The client liked Piper's work.
+Richie and Clay are talking about Pogba's strike during the match.
+Sybille is trying to make an online registration for the flight AF3581 from Minneapolis to Paris the 29th. Sybille's son couldn't get his flight yesterday, so she asked for it to be postponed. Delta and Air France share a flight code, so it's not possible to transfer a ticket between the two airlines.
+Natalia, Harriet and Lara will book the flight today.
+Slade will come to Hans' practice right now and bring the ball.
+Holt wants to buy his 21-year-old sister a set of DVDs and cosmetics for her birthday.
+Georgia is going to wear it to parties.
+Miley doesn't want to go to work tomorrow.
+Greg is coming to BG for a business trip and will stay for two nights at Nina's place. He will be going directly to work and will spend two days at work and then back to the city.
+Amal and Amir like Beyonce's tweet.
+Alexa hasn't seen the last America's Got Talent. Alec likes the girl and thinks she might win the edition.
+Kelly still hasn't received the rent money from John. John sent the money to the wrong account. John will go to the bank tomorrow and ask if they can re-send it to the right account.
+James is going to work, so he's not watching the game.
+Lilian is at Helen's place because her phone battery died.
+Barbara asked Freddy to sing at the school concert on Friday. Freddy will send Simon three backing tracks. Simon will send Freddy his email address.
+Tommy's mum didn't pick him up from the station, so he took a bus. She's at school already. Wayne and Tommy will meet in the evening.
+Tobias and Trevor will meet for a beer at 9 at Tobias' place.
+Israel hasn't had the time to sew anything yet. Autumn hasn't checked the tests for a month because the dress wouldn't sew itself. Autumn will put some photos of the dress on the site soon.
+Frances has just returned from a holiday in the Vosges. She had a great time and didn't spend a lot of money.
+Paula can't get past 637 levels in the game. Stewart suggests looking up the cheats online.
+There's an ad coming up to be a computer investigator and you can earn almost 80 thou.
+Jackie's sister-in-law got pregnant. Jackie is worried she won't have enough money to raise the kids. Deadrana tries to cheer her up.
+Mike, Joseph and Sean are going to the lecture tomorrow morning. Sean has never managed it, so he doesn't think it's even possible. They all make notes, but Sean doesn't want to share them.
+Anna has a stomachache. She ate cereal with milk and a banana for breakfast. Joanna will get her a hot tea with fresh mint leaves in 10 minutes.
+Dolph reminds Ziggler to bring his passport tomorrow.
+Kate and Jeff are in the room next to the reception. A woman is making a cake with a huge penis on it in a small room under the stairs.
+Larry and Kirsten are going to have a vote on the insurance policy. Kirsten will consult with Jamie and John. Larry wants to see a menorah in the lobby next year.
+Chloe is going to Megan's house tonight. Lesley wants Chloe to come home and let the dog out.
+Natalie's wallet is in Tobias' room.
+Phil is on his way from one client to another. Rob needs to see Phil in person. Phil will be in Rob's office first thing tomorrow morning.
+Martin wants to break up with Nicole, but he's asexual and doesn't want to hurt her. He wants to give it a try first.
+Mike woke up with an allergy.
+David wants to get a new tattoo. He's thinking about a scull and rose on his back. Mike will go get a tattoo with him.
+William is making spaghetti. Olivia will buy fresh tomatoes. Beth will buy some chocolate for after the dinner.
+The road from the swimming pool to Waitrose is blocked of and vans everywhere. Peter has to finish the presentation for the repairs team tomorrow. Eileen wanted Peter to do it.
+Matt and Nick don't know what internet connection they have. Matt needs it for the application. Nick usually uses his mobile service. Nick will let Matt know.
+Baron, Gabriel and Gavin have a match next week. Gabriel's tutor wanted to join them.
+Mia, Jennifer, Peter and Karine think Donald Trump is evil. They think he is trying to shake the world's order.
+The tickets cost a lot, but the rest is extra cheap. Children under 12 get 50% off.
+Tina is jealous of Demi's relationship with Patrick. Tina wants to learn how to transfer from hating men to having sex with them as soon as possible, but she only likes one type at the moment. Demi advises her to chill a bit and look for ather types.
+Nanna has broken her leg and can't visit Freddie and Winnie. Mummy and Daddy will visit them when they can.
+Mark will buy tickets for Clint and Phil to see 'Batman: New Beginning' this Saturday at 7.
+There is a lot of mould in Betty's spare bedroom upstairs and in the dinign room downstairs. Andy thinks it's caused by condensation. He will install a fan system in the loft to dilute the air and take moisture out of the house. He'll send Betty a detailed quote for the work by Friday.
+Warren locked the door on Gina's request.
+Claire and Aaron are going to the conference about relations at school. Aaron is giving two lectures and he will be a host there. Jo is having a workshop on teamwork. Claire is signing up for the workshop.
+Rob wants to sell his flat as he's thinking about having a baby. He moved in a year ago and the flat is too small. Rob is seeing his friend who's relocating to another city and offers a good price.
+Evan talked to Ethan about the function. Ethan might not come. Evan will try to make Ethan come.
+Daisy is in Naples. She took a ferry early in the morning yesterday. Charlie and Daisy want to meet again. Charlie will take a train to Florence on 1-5 of September.
+Adele is still listening to the song that Kode recommended her. Kode has that song in his music library for 3 years. He will give Adele the whole album in USB when he is free.
+Leah told Ian that he dumped Claire years ago. Ian doesn't know Claire. Maddie will ask her next time.
+Violet is going on vacation and she's going to get a Brazilian waxing. Paisley has been in a waxing salon once and she didn't like it. Violet uses scrubs and moisturize her skin but it's still bad.
+Suzy reminds Linda to follow her on Instagram.
+The trade deadline is today. John would like to get Lamar Jackson, but he doesn't know if he has rights to him, because he's on waivers and he's hoping RGIII and Brock play or just wait. John has never seen a ream trade a big player for a quarterback this late in the season.
+Amelia's mum was on a crazy diet and she gained 5 pounds.
+Carrie has just returned from Fantastic Beast. Gina and Alex saw it last week. Gina loved Eddie Redmayne as Newt. Alex is thinking of going this weekend with Lane to see it.
+Amelia can't tell Emily what her favourite colour is.
+Mary moved to Southampton in December.
+Shanon, Victor, Oliver and Sid's teacher has been fired and thrown out of the school.
+Alex likes the flash better than the superman.
+Marek took a picture of a guy's ass on the escalator in a shopping mall.
+It's supposed to rain. Daniel's sister is visiting. Mark and Daniel will have drinks at Mark's place tonight.
+Bart bombed his economy final and ended up with a bad score. Bart didn't study for the final because he was playing StarCraft. Bart is not going to play games during school. Adrian got a reasonable grade this semester. Bart will re-take the class next year.
+Margot bought a bottle of wine for Nancy's birthday. Yvonne hasn't bought anything yet.
+Lindsay and Finlay came to Elliot's birthday party. Elliot loved it.
+Jennifer, Jack and Reece will watch the latest Netflix film tomorrow evening.
+Sean has decided that his spirit animal is a tortoise.
+Mary is back at work. Susie is great and Mary has a photo of her.
+Patti's cat is fine and she will pick it up from the vet's later. Patti will pop home and fetch the cage after work. She should be there at 5.
+Kate is at the grocery store. She will buy an apple for George and tangerines for herself.
+Sam wants to buy a pair of earphones in white for £187. Lia can't lower the price, because of the company policy. Sam will have the earphones delivered to him.
+Kelly, Meghan and Mary are going to wear red dresses and bright red lipstick.
+Kate will borrow Emilly's blue handbag for Monica's wedding on Friday. Emilly will bring it to the office tomorrow.
+Gina will visit Monica in her office on the 2nd floor, room 112.
+Nathan wants to buy himself a bike in spring. He also got a stationary bike so he can be in shape during winter. His goal for the summer is 100 km/h.
+Parker likes the DC Universe better than the marvel universe. Jason has downloaded the latest episode of arrow season 7 and will text Parker when it's done.
+Michael is at the airport on his way back from 2 weeks trip to Brazil and Chile. He's in Boston next weekend because he found a cheap ticket. Kai travels a lot. Kai has a conference on the 8th of December. Kai needs to rest to avoid burnout. Michael is thinking of resigning from his job in London.
+Jacob will pick up the fruits from Carol's garden on Wednesday at 6 pm.
+Molly can't think of what to say today. It's the silly season.
+Janette has got mice in her kitchen.
+Lawrence hasn't finished with the article yet, but will do it in a few minutes. The piece is needed by Madison today.
+Julia's parents are arguing about where to eat. She doesn't want to eat with them anymore. She will call Ronald when she gets back.
+Agata's new job is in JavaScript, not Java. Guido has trouble understanding Agata's posts on Facebook. Agata doesn't speak to her husband in Chinese language.
+Luz and Alejandro are going to meet for the first time in 2 weeks. Luz will be there on the 20th of December at 4 PM. Alejandro will pick her up.
+Sam started the career mode in fifa at the age of 19.
+Ethan is downtown. He will buy a kebab for Damian.
+Adam has just finished packing for his flight. He will be there in less than 24 hours. Hannah will remind Dad that the plane was rescheduled and will arrive one hour later. Adam and Hannah will meet for dinner tomorrow. It's been half a year since Adam's last visit.
+Matthew has a cold. Lisa advises him to drink orange juice and make soup.
+Kyle can't take the car to take Harry to the mechanic as he's already running late. He'll get him by bus.
+Bailey's closet got too small and now the fabric's creeping onto the shelves. Bailey has bought 4 boxes of fabric. Mikaela bought one box at Ikea.
+Toby proposed to Susan. They stayed in a 4-star hotel near the beach. They spent most time walking along the seaside. Melissa will send Susan some photos.
+Olivia is having fun with her grand daughter Linta at Eva's party. Eva has to leave in an hour because she has to go home and every one would be leaving too. Olivia will keep her ready and bring a bottle of milk. She will drop her off tomorrow.
+Jack will be 10 minutes late. Laura will wait inside.
+Breonna asks Melissa if she's ok with men grabbing women whenever they feel like it. Melissa says not all men are pigs. Hailey's friend was yelled at by a girl for 5 minutes because he held the door for her and said “Ladies first”.
+Zoe sends Frank a video.
+Stefano and Josie like Eco's Foucault's Pendulum. Josie would like to read one of Eco's novels in Italian, but she's not sure her level of Italian is adequate.
+Evan has got the flu and has to cancel his lesson with Dennis tomorrow. He will reschedule for next Thursday.
+Amanda is going to a free concert in the city park tonight at 9 p.m. Patrick and Camille will join her.
+Bobby is annoyed by pharmaceuticals, medicine and drugs. He was watching a film last night and saw a commercial for mints. He did some research and found out that mints are not an illness. The pharmaceutical industry is worth $1.2 billion today.
+Dave sends Greg his notes from statistics. Greg doubts his notes are better than Dave's.
+Mark is going out. Sally doesn't feel well. Mark will pick Sally up.
+Sandy and Joy are meeting on Friday at 11 am for a dress shopping. Lina didn't like Joy's dress, because she thinks it has too much cleavage.
+It's raining. Val and Candy will wait half an hour to see if the rain stops.
+Ted kept plasters till this morning after his shower.
+Lily will call Kyle in 10 minutes via Facetime.
+Taylor is throwing a party tomorrow at 8 PM at his house. His parents are away and 10 people have already confirmed. Harry is in.
+Sierra and Jeremy haven't received the grant yet. Tomas is broke and checking his bank account every hour. Sierra will lend him some money.
+Charles and Camilla are going to visit the German markets in Birmingham and Manchester this weekend. Charles will go for the sausage and beer. Camilla will try the mulled wine.
+Zoe and Xiara didn't get the RGS grant last year. Pamela will have a look at the website.
+Ava is shorter than penguins.
+Ursula got a 93 on her French exam. Vaughn got 65.
+There was an emergency at school today. Three engines and ambulance were called. It turned out to be a drill.
+Marlow, Perry, Janet, Forster and Forster are going on holiday to Asia in September. They will meet tomorrow at 8 pm over beer and talk.
+Lee's client manager, who normally wears only hoodies and hoodies, put on a proper dress shirt and a suit jacket today. He has some sort of a client related presentation. Lee has been working at the company for almost 5 months and this is the first time he has seen him dressed up. Lee took a picture and will post it on Facebook. Lee pre-purchased a Reaper of Souls CE.
+Boris will bring home the clothes that are hanging outside.
+Barry, Jake, Dave and Kelly will march in Women's strike. They will meet around the campus at noon.
+John and Laurel will meet tomorrow at Jade's collection at 5 pm to buy a birthday gift for Diana.
+Rachel got a new siamese cat. She named her Portia. Rachel is allergic to cats.
+There is an after party at Mark's house after the wedding. Matt, Bart and Kristina are going.
+Russel and Diana will buy a present for mum.
+Amy looks serious all the time. Owen and Neil haven't talked to her. Penny and Owen want to meet her in person.
+Rachel and Wai are going to the museum. They will meet at 4 at the main entrance. After that, they will go to a bar. Rachel is worried they won't like her. Wai assures her they always welcome new people to their team. Rachel doesn't know which project will be assigned to her.
+Tom is looking for Robert. Robert is not in town.
+Dorothea has a birthday today. She's going to meet Tom and they're going to eat something in the town. Elena wishes her all the best. Dorothea's birthday party is on Saturday.
+Derek and Jules don't have class tomorrow, because it's Friday.
+Ainsley can't help Jane with her thesis because she has a cold.
+Lydia's legs are getting better after months of working out.
+Mick has never done any student exchanges before. Amka is doing a lot of Erasmus. Mick is going to the club with his friends for Halloween. There was a plan for him to go to London with his grandparents, but his grandma is having some health issues, so the plan doesn't exist anymore. Mick and Amka don't celebrate Halloween in Poland.
+Karine sends Jessie a video of herself and Jessie at kindergarten.
+Cael hasn't got the dress ready yet. Mae hopes to have it soon.
+Fiona is in love with her student Conrad. She can't stand it when he's in one room with him. She wants to be around him all the time but she doesn't know what to do about it.
+Tim, John, Jeremy and Alice are worried about the situation in Kongo.
+Margaret and Evans will meet on 4th and 11th of December at 10:00 or 11:00. Evans might not be in town on 18th. If he is, Margaret will let him know next week.
+Bradley is busy at work. Joanne wants him to contact her as she has something to tell him.
+Iris's husband is famous. Iris's parents are glad that Pete found a decent man. Pete will be home in 1 hour.
+Iris is trying to remove herself from an expense. Luke, Ken, Gerardo, Julia, Sara, George and Gerardo help Iris.
+Ola will be free by 8. Kurt will call him.
+Conny has to write a paper for next week. She did most of her research on the internet. Fitz advised her to go to the library.
+Archie and Louis have different opinion about Melanie.
+Carly and Cindy are laughing at her because she asked him out.
+Kirsten is going bowling with her youth group this Friday at 7 pm. Alex should be on time.
+Sam doesn't think he likes her. Cathy and Kate think he does. Sam will talk to him tomorrow.
+Jess had a dream about being a lion tamer and wants to know if it means she should go to Africa this summer or if she will meet a handsome zookeeper. Lynn and Charlie don't believe in dreams but believe they reflect our subconsciousness.
+Charles is worried about his gluten intolerance. Karen suggests he should stop eating gluten for a month and see if he feels better. Monica advises him to read the articles she sent him.
+Ulysses got an A and Peter got a B. Martha will check her grades on the course page.
+Ralph and Andrew are laughing at a joke about sinking a polish battleship in water.
+Linda missed the train. The next one will be in one hour. The ticket cost 80 euros.
+Martha wants to buy the lenses from Ophelia's profile picture from Crazy Lenses. Martha will check the lenses.
+Linda is on a flower market looking for flowers for mum. She doesn't know which one she should buy. Michael recommends tulips, roses, carnations and freesias.
+Tim will be late for the presentation. Gary will try and delay the main presentation.
+Marcus will pick up Mark from the airport on Thursday at 4 pm. Anna will call him and give him Leslie's number.
+Lewandowska, Joanna's thesis mentor, has measles. She is in hospital and anyone who had contact with her within the last couple of days must get vaccinated. They are organizing vaccinations in the main building from 17th until 19th. Joanna will try to do it before work on 18th.
+Thelma doesn't have anything to wear. Louisa will bring her red velvet dress.
+Joseph will take his car to the opera instead of taking a taxi.
+Carl is waiting for Meg. She needs 5 more minutes as she has lost her key.
+Ben is having a downtime today. Kim will see him tonight for pizza with coke.
+Jack and Oliver are shocked that Stan Lee died.
+Maria is fed up with her job. Felix and Anastasia try to calm her down.
+Ryanair cancelled 400,000 flights. Luke booked another flight with easyjet. Elijah's 2 flights have been cancelled.
+Rachel's aunt was injured in a car accident. The driver was speeding and didn't see the red light. He will pay for the rehabilitation. Rachel will give her aunt a hug.
+Monica got drunk at the office party two months ago and became friendly with Ross. Now Monica is pregnant. Ross is married.
+Luke got his ass kicked surfing today. He had 3 wipeouts and one surfboard to the head. Low tide is 2:22 PM tomorrow.
+Benjamin wasn't able to go to Friday night's basketball game because his mom has a flu. Alex's team won the game 101-98. Benjamin will go to the next one next weekend.
+Jamilla reminds Kiki and Yoyo that the audition starts at 7.30 PM on Antena 3.
+Marta accidentally sent Agnieszka and Weronika a gif.
+There was a meet and greet with James Charles in one of the malls in Birmingham. British media had some negative comments on it. James called LBC and introduced himself on air.
+Janice's boyfriend forced her to watch Deadpool 2 and Avengers 2.

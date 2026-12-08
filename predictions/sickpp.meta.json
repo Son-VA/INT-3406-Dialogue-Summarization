@@ -1,0 +1,22 @@
+{
+  "model": "sickpp",
+  "backbone": "facebook/bart-large-xsum",
+  "mode": "finetune",
+  "checkpoint_source": "runs/sickpp/final_model",
+  "params": 406293504,
+  "params_train": 660379648,
+  "gpu": "2 x Tesla T4",
+  "train_hours": 6.91,
+  "infer_sec_per_dialogue": 0.9017,
+  "infer_gpu": "Tesla T4",
+  "batch_size": 32,
+  "infer_batch_size": 4,
+  "seed": 516,
+  "epochs": 19.98,
+  "num_beams": 20,
+  "fp16": false,
+  "train_fp16": true,
+  "input_field": "input_text",
+  "n_test": 819,
+  "dataset_test_sha256": "bac9728a3f358493da3b2ca075f381e638702e278cf6ad057685aadaffaf78b5"
+}

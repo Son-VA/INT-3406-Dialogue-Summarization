@@ -1,0 +1,34 @@
+{
+  "model": "sickpp",
+  "gpu": "Tesla T4, Tesla T4",
+  "n_gpus": 2,
+  "train_hours": 6.91,
+  "epochs_done": 19.98,
+  "optimizer_steps": 9200,
+  "per_device_batch_size": 4,
+  "grad_accumulation": 4,
+  "effective_batch_size": 32,
+  "seed": 516,
+  "learning_rate": 3e-06,
+  "optimizer": "adamw_bnb_8bit",
+  "fp16": true,
+  "params_train": 660379648,
+  "params_inference": 406293504,
+  "peak_vram_train_gb_rank0": 10.53,
+  "inference_seconds_per_dialogue": 0.9017,
+  "inference_gpu": "cuda",
+  "inference_batch_size": 4,
+  "num_beams": 20,
+  "inference_fp16": false,
+  "pred_len_tokens_mean": 26.18,
+  "libraries": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "4.46.3",
+    "accelerate": "1.1.1"
+  },
+  "deviations_from_paper": [
+    "optimizer adamw_bnb_8bit (paper: Adam)"
+  ],
+  "run_dir": "runs/sickpp"
+}

@@ -1,4 +1,3 @@
-# Viết lại mô hình decoder SICK++ cho transformers 4.46.
 from dataclasses import dataclass
 from typing import Optional
 
@@ -9,7 +8,6 @@ from transformers import BartForConditionalGeneration, PreTrainedModel
 from transformers.modeling_outputs import BaseModelOutput, Seq2SeqLMOutput
 from transformers.models.bart.modeling_bart import BartDecoder, shift_tokens_right
 
-# Hàm adapter ép cách khởi tạo token mới của transformers 4.46 -> transformers 4.30, dùng cho cả SICK và SICK++.
 def resize_like_upstream(model, new_num_tokens):
     model._resize_final_logits_bias(new_num_tokens)
 
@@ -68,7 +66,6 @@ class BartForConditionalGenerationDualDecoder(BartForConditionalGeneration):
         model.generation_config = base.generation_config
         return model
 
-    # Bỏ decoder phụ sau khi train xong, để SICK++ lưu và nạp như BART thường.
     def export_summarizer(self):
         base = BartForConditionalGeneration(self.config)
         state = {k: v for k, v in self.state_dict().items() if not k.startswith("extra_")}

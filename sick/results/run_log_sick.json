@@ -1,0 +1,32 @@
+{
+  "model": "sick",
+  "gpu": "Tesla T4, Tesla T4",
+  "n_gpus": 2,
+  "train_hours": 5.79,
+  "epochs_done": 19.98,
+  "optimizer_steps": 9200,
+  "per_device_batch_size": 4,
+  "grad_accumulation": 4,
+  "effective_batch_size": 32,
+  "seed": 516,
+  "learning_rate": 3e-06,
+  "optimizer": "adamw_torch",
+  "fp16": true,
+  "params_train": 406293504,
+  "params_inference": 406293504,
+  "peak_vram_train_gb_rank0": 10.5,
+  "inference_seconds_per_dialogue": 0.8924,
+  "inference_gpu": "cuda",
+  "inference_batch_size": 4,
+  "num_beams": 20,
+  "inference_fp16": false,
+  "pred_len_tokens_mean": 26.22,
+  "libraries": {
+    "python": "3.13.16",
+    "torch": "2.11.0+cu130",
+    "transformers": "4.46.3",
+    "accelerate": "1.1.1"
+  },
+  "deviations_from_paper": [],
+  "run_dir": "runs/sick"
+}

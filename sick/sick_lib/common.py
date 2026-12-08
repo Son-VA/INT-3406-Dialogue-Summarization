@@ -1,4 +1,3 @@
-# Các hàm dùng chung cho các scripts trong sick.
 import hashlib
 import json
 import os
@@ -7,12 +6,10 @@ import sys
 import nltk
 import numpy as np
 
-# Dữ liệu SAMSum.
 SICK_DIR = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SAMSUM_DIR = os.path.join(SICK_DIR, "data", "samsum")
 SAMSUM_TEST = os.path.join(SAMSUM_DIR, "test.jsonl")
 
-# Cố định seed cho random, numpy và torch để các lần chạy cho kết quả giống nhau.
 def set_seed(seed):
     random.seed(seed)
     np.random.seed(seed)
@@ -23,13 +20,11 @@ def set_seed(seed):
     except ImportError:
         pass
 
-# Ghi kết quả ra file .json, tạo thư mục cha nếu chưa có.
 def save_json(path, obj):
     os.makedirs(os.path.dirname(os.path.abspath(path)), exist_ok=True)
     with open(path, "w", encoding="utf-8") as f:
         json.dump(obj, f, ensure_ascii=False, indent=2, default=str)
 
-# Kiểm tra các file dữ liệu có cùng nội dung không bằng mã băm SHA-256.
 def sha256_file(path):
     h = hashlib.sha256()
     with open(path, "rb") as f:
@@ -43,7 +38,6 @@ def short_path(value):
         return os.path.basename(os.path.normpath(value))
     return value
 
-# Ghi lại các phiên bản python, các thư viện chính và GPU để đưa vào nhật kí chạy.
 def environment_info():
     info = {"python": sys.version.split()[0]}
     for mod in ("torch", "transformers", "accelerate", "rouge_score", "bert_score", "nltk"):
@@ -71,7 +65,6 @@ def gpu_peak_memory_gb():
     except ImportError:
         return None
 
-# Tách đoạn văn thành danh sách các câu.
 def split_sentences(text):
     try:
         return nltk.sent_tokenize(text)
@@ -79,6 +72,5 @@ def split_sentences(text):
         nltk.download("punkt_tab", quiet=True)
         return nltk.sent_tokenize(text)
 
-# Đặt mỗi câu trên 1 dòng.
 def sent_newlines(text):
     return "\n".join(split_sentences(text.strip()))

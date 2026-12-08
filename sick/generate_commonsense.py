@@ -1,4 +1,3 @@
-# Tạo lại tri thức thường thức cho SAMSum với COMET-ATOMIC 2020 (BART) và SBERT, dùng cho SICK và SICK++.
 import argparse
 import json
 import os
@@ -12,12 +11,10 @@ sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sick_lib.common import SAMSUM_DIR, environment_info, save_json, short_path, split_sentences
 from sick_lib.data import read_jsonl
 
-# 5 quan hệ của COMET-ATOMIC 2020 được dùng trong SICK++.
 RELATIONS = ["HinderedBy", "xWant", "xIntent", "xNeed", "xReason"]
 
 TURN = re.compile(r"^\s*([^:\n]{1,40}):\s?(.*)$")
 
-# Tách hội thoại thành danh sách lượt nói.
 def split_turns(dialogue):
     turns = []
     for line in dialogue.replace("\r\n", "\n").split("\n"):
@@ -36,7 +33,6 @@ def split_turns(dialogue):
 def query(head, rel):
     return f"{head} {rel} [GEN]"
 
-# Mô hình COMET-ATOMIC 2020 (BART) - các tham số lấy từ config paper.
 class Comet:
     def __init__(self, path, device, fp16, num_beams):
         from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
@@ -56,7 +52,6 @@ class Comet:
         dec = self.tok.batch_decode(out, skip_special_tokens=True, clean_up_tokenization_spaces=False)
         return [[d.strip() for d in dec[i * self.k:(i + 1) * self.k]] for i in range(len(queries))]
 
-# Biến câu thành vector theo cách của Sentence-BERT.
 class Sbert:
     
     def __init__(self, name, device):
@@ -104,9 +99,6 @@ def main():
     ap.add_argument("--num_beams", type=int, default=5)
     ap.add_argument("--sbert_model", default="sentence-transformers/all-mpnet-base-v2")
     ap.add_argument("--fp16", action="store_true", help="half precision on GPU")
-    ap.add_argument("--max_hours", type=float, default=None,
-                    help="stop COMET generation after this many hours, keep the cache, exit with code 3 "
-                         "(Kaggle: a commit over 12 h loses its output). Re-run to continue.")
     ap.add_argument("--resume_cache", default=None, help="_query_cache.jsonl of an earlier, unfinished run")
     args = ap.parse_args()
 
@@ -117,7 +109,6 @@ def main():
         rows = read_jsonl(os.path.join(args.samsum, f"{split}.jsonl"))
         data[split] = rows[: args.train_limit] if (args.train_limit and split == "train") else rows
 
-    # Gom câu cần sinh tri thức (lượt nói mọi split, tóm tắt train), bỏ trùng và xếp theo độ dài.
     turns = {s: {r["id"]: split_turns(r["dialogue"]) for r in rows} for s, rows in data.items()}
     summ_sents = {}
     if "train" in data and not args.no_summary:
@@ -131,7 +122,6 @@ def main():
         heads.update(sents)
     queries = sorted({query(h, rel) for h in heads for rel in RELATIONS}, key=len)
 
-    # Chạy COMET và ghi lại kết quả.
     os.makedirs(args.out, exist_ok=True)
     cache_path = os.path.join(args.out, "_query_cache.jsonl")
     cache = load_cache(cache_path)
@@ -142,13 +132,10 @@ def main():
             for q, o in new.items():
                 fc.write(json.dumps({"q": q, "out": o}, ensure_ascii=False) + "\n")
         cache.update(new)
-        print(f"resumed {len(new)} cached queries", flush=True)
     todo = [q for q in queries if q not in cache]
-    print(f"device={device} heads={len(heads)} queries={len(queries)} cached={len(queries) - len(todo)}", flush=True)
     t0 = time.time()
     if todo:
         comet = Comet(args.comet_model, device, args.fp16, args.num_beams)
-        print("COMET generation kwargs:", comet.gen, flush=True)
         with open(cache_path, "a", encoding="utf-8") as fc:
             for s in range(0, len(todo), args.batch_size):
                 batch = todo[s:s + args.batch_size]
@@ -156,21 +143,11 @@ def main():
                     cache[q] = outs
                     fc.write(json.dumps({"q": q, "out": outs}, ensure_ascii=False) + "\n")
                 fc.flush()
-                done = s + len(batch)
-                if done % (args.batch_size * 50) < args.batch_size or done == len(todo):
-                    el = time.time() - t0
-                    print(f"  {done}/{len(todo)} queries, {el / 60:.1f} min, "
-                          f"~{el / done * (len(todo) - done) / 3600:.2f} h left", flush=True)
-                if args.max_hours and time.time() - t0 > args.max_hours * 3600 and done < len(todo):
-                    print(f"TIME BUDGET: stopped after {done}/{len(todo)} queries; cache kept. "
-                          "Run again with --resume_cache to finish.", flush=True)
-                    sys.exit(3)
         del comet
         if device == "cuda":
             torch.cuda.empty_cache()
     comet_seconds = time.time() - t0
 
-    # Chọn suy luận bằng SBERT.
     t1 = time.time()
     sbert = Sbert(args.sbert_model, device)
     texts = sorted(heads | {c for q in queries for c in cache[q]})
@@ -184,9 +161,8 @@ def main():
         k = int(torch.argmax(sims))
         return cs, {"out": cands[k][1], "relation": cands[k][0], "score": round(float(sims[k]), 4)}
 
-    # Ghi kết quả.
     base = os.path.join(args.out, "comet")
-    stats, example = {}, None
+    stats = {}
     for split, per_split in turns.items():
         dia, z = {}, {}
         for did, tlist in per_split.items():
@@ -195,9 +171,6 @@ def main():
                 cs, best = entry(f"{spk} {txt}".strip())
                 dia[did].append({"speaker": spk, "sentence": txt, **cs})
                 z[did][str(k)] = best
-            if example is None and tlist:
-                example = {"id": did, "turns": [f"{a} {b}" for a, b in tlist][:4],
-                           "selected": [z[did][str(k)] for k in range(min(4, len(tlist)))]}
         save_json(os.path.join(base, "dialogue", "samsum", f"comet_{split}.json"), dia)
         save_json(os.path.join(base, "dialogue", "samsum", "sentence_transformer", f"comet_{split}_z.json"), z)
         rel_counts = {r: sum(1 for d in z.values() for v in d.values() if v["relation"] == r) for r in RELATIONS}
@@ -223,9 +196,6 @@ def main():
             "n_queries": len(queries), "comet_seconds_this_run": round(comet_seconds, 1),
             "sbert_seconds": round(time.time() - t1, 1), "stats": stats, "environment": environment_info()}
     save_json(os.path.join(args.out, "generation_info.json"), info)
-    print(json.dumps({k: info[k] for k in ("n_queries", "comet_seconds_this_run", "sbert_seconds", "stats")},
-                     indent=1, ensure_ascii=False))
-    print("example:", json.dumps(example, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

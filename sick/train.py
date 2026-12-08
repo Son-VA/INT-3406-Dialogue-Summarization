@@ -203,10 +203,6 @@ class EpochTimer(TrainerCallback):
             sec = time.time() - self._t
             self.epochs.append({"epoch": round(state.epoch or 0, 3), "seconds": round(sec, 1),
                                 "global_step": state.global_step})
-            if state.is_world_process_zero:
-                left = (args.num_train_epochs - (state.epoch or 0)) * sec / 3600
-                print(f"[epoch {state.epoch:.2f}] {sec / 60:.1f} min/epoch (training only), "
-                      f"about {left:.1f} h left at this speed", flush=True)
 
 
 def main():
@@ -215,12 +211,9 @@ def main():
         os.environ.setdefault("TORCH_FORCE_NO_WEIGHTS_ONLY_LOAD", "1")
     set_seed(args.seed)
     world = int(os.environ.get("WORLD_SIZE", "1"))
-    rank = int(os.environ.get("RANK", "0"))
     use_cuda = torch.cuda.is_available()
     fp16 = use_cuda if args.fp16 is None else args.fp16
-    if args.total_batch_size % (args.per_device_batch_size * world):
-        raise SystemExit("total_batch_size must be divisible by per_device_batch_size * n_gpus")
-    grad_acc = args.total_batch_size // (args.per_device_batch_size * world)
+    grad_acc = max(1, args.total_batch_size // (args.per_device_batch_size * world))
     eval_strategy = args.eval_strategy
     if eval_strategy == "auto":
         eval_strategy = "no" if args.mode == "sickpp" else "epoch"
@@ -241,10 +234,6 @@ def main():
     else:
         model = base
     n_params = sum(p.numel() for p in model.parameters())
-    if rank == 0:
-        print(f"mode={args.mode} params={n_params / 1e6:.1f}M vocab={len(tok)} world={world} "
-              f"per_device={args.per_device_batch_size} grad_acc={grad_acc} fp16={fp16}")
-        print("generation config:", model.generation_config.to_dict())
 
     input_field = "dialogue" if args.mode == "base" else "input_text"
     train_rows = read_jsonl(os.path.join(args.data_dir, "train.jsonl"))
@@ -300,8 +289,6 @@ def main():
         disable_tqdm=args.disable_tqdm,
     )
     resume = get_last_checkpoint(ckpt_dir) if args.resume else None
-    if rank == 0 and args.resume:
-        print("resume from:", short_path(resume))
     budget, epoch_timer = TimeBudget(args.max_hours), EpochTimer()
     elapsed = ElapsedTracker(ElapsedTracker.previous_seconds(resume))
     trainer = SickTrainer(
@@ -317,8 +304,6 @@ def main():
 
     if args.probe:
         if trainer.is_world_process_zero():
-            print(f"PROBE OK: peak GPU memory (GB) rank0 = {gpu_peak_memory_gb()}, "
-                  f"{train_seconds:.0f}s for 3 steps of {args.total_batch_size} samples")
             shutil.rmtree(ckpt_dir, ignore_errors=True)
         return
 
@@ -347,9 +332,6 @@ def main():
         }
         save_json(os.path.join(args.output_dir, "train_summary.json"), summary)
         save_json(os.path.join(args.output_dir, "log_history.json"), trainer.state.log_history)
-        print(json.dumps({k: summary[k] for k in ("train_runtime_s", "global_step", "epochs_done",
-                                                  "stopped_by_time_budget", "best_metric",
-                                                  "peak_gpu_mem_gb_rank0")}, indent=2))
         if args.cleanup_checkpoints and not budget.triggered:
             for d in glob.glob(os.path.join(ckpt_dir, "checkpoint-*")):
                 shutil.rmtree(d, ignore_errors=True)

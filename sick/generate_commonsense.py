@@ -5,9 +5,6 @@ import re
 import sys
 import time
 
-if hasattr(sys.stdout, "reconfigure"):
-    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-
 import torch
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
@@ -102,8 +99,6 @@ def main():
     ap.add_argument("--num_beams", type=int, default=5)
     ap.add_argument("--sbert_model", default="sentence-transformers/all-mpnet-base-v2")
     ap.add_argument("--fp16", action="store_true", help="half precision on GPU")
-    ap.add_argument("--max_hours", type=float, default=None,
-                    help="optional time limit in hours; keeps _query_cache.jsonl and exits with code 3 to resume later")
     ap.add_argument("--resume_cache", default=None, help="_query_cache.jsonl of an earlier, unfinished run")
     args = ap.parse_args()
 
@@ -137,13 +132,10 @@ def main():
             for q, o in new.items():
                 fc.write(json.dumps({"q": q, "out": o}, ensure_ascii=False) + "\n")
         cache.update(new)
-        print(f"resumed {len(new)} cached queries", flush=True)
     todo = [q for q in queries if q not in cache]
-    print(f"device={device} heads={len(heads)} queries={len(queries)} cached={len(queries) - len(todo)}", flush=True)
     t0 = time.time()
     if todo:
         comet = Comet(args.comet_model, device, args.fp16, args.num_beams)
-        print("COMET generation kwargs:", comet.gen, flush=True)
         with open(cache_path, "a", encoding="utf-8") as fc:
             for s in range(0, len(todo), args.batch_size):
                 batch = todo[s:s + args.batch_size]
@@ -151,15 +143,6 @@ def main():
                     cache[q] = outs
                     fc.write(json.dumps({"q": q, "out": outs}, ensure_ascii=False) + "\n")
                 fc.flush()
-                done = s + len(batch)
-                if done % (args.batch_size * 50) < args.batch_size or done == len(todo):
-                    el = time.time() - t0
-                    print(f"  {done}/{len(todo)} queries, {el / 60:.1f} min, "
-                          f"~{el / done * (len(todo) - done) / 3600:.2f} h left", flush=True)
-                if args.max_hours and time.time() - t0 > args.max_hours * 3600 and done < len(todo):
-                    print(f"TIME BUDGET: stopped after {done}/{len(todo)} queries; cache kept. "
-                          "Run again with --resume_cache to finish.", flush=True)
-                    sys.exit(3)
         del comet
         if device == "cuda":
             torch.cuda.empty_cache()
@@ -179,7 +162,7 @@ def main():
         return cs, {"out": cands[k][1], "relation": cands[k][0], "score": round(float(sims[k]), 4)}
 
     base = os.path.join(args.out, "comet")
-    stats, example = {}, None
+    stats = {}
     for split, per_split in turns.items():
         dia, z = {}, {}
         for did, tlist in per_split.items():
@@ -188,9 +171,6 @@ def main():
                 cs, best = entry(f"{spk} {txt}".strip())
                 dia[did].append({"speaker": spk, "sentence": txt, **cs})
                 z[did][str(k)] = best
-            if example is None and tlist:
-                example = {"id": did, "turns": [f"{a} {b}" for a, b in tlist][:4],
-                           "selected": [z[did][str(k)] for k in range(min(4, len(tlist)))]}
         save_json(os.path.join(base, "dialogue", "samsum", f"comet_{split}.json"), dia)
         save_json(os.path.join(base, "dialogue", "samsum", "sentence_transformer", f"comet_{split}_z.json"), z)
         rel_counts = {r: sum(1 for d in z.values() for v in d.values() if v["relation"] == r) for r in RELATIONS}
@@ -216,9 +196,6 @@ def main():
             "n_queries": len(queries), "comet_seconds_this_run": round(comet_seconds, 1),
             "sbert_seconds": round(time.time() - t1, 1), "stats": stats, "environment": environment_info()}
     save_json(os.path.join(args.out, "generation_info.json"), info)
-    print(json.dumps({k: info[k] for k in ("n_queries", "comet_seconds_this_run", "sbert_seconds", "stats")},
-                     indent=1, ensure_ascii=False))
-    print("example:", json.dumps(example, ensure_ascii=False, indent=1))
 
 
 if __name__ == "__main__":

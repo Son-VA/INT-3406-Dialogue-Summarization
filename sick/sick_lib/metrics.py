@@ -1,4 +1,3 @@
-# Tính ROUGE và BERTScore.
 import numpy as np
 from rouge_score import rouge_scorer, scoring
 

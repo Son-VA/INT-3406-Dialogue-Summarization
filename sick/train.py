@@ -1,4 +1,3 @@
-# Fine-tune BART-large-XSum theo 3 chế độ SICK, SICK++ và base (không tri thức).
 import argparse
 import glob
 import json
@@ -37,7 +36,6 @@ def parse_args():
     ap.add_argument("--data_dir", required=True, help="output folder of build_inputs.py")
     ap.add_argument("--output_dir", required=True)
     ap.add_argument("--model_name", default="facebook/bart-large-xsum")
-    # Các tham số lấy từ paper và repo của tác giả.
     ap.add_argument("--epochs", type=float, default=20)
     ap.add_argument("--max_steps", type=int, default=-1, help="overrides --epochs when > 0")
     ap.add_argument("--lr", type=float, default=3e-6)
@@ -47,10 +45,9 @@ def parse_args():
     ap.add_argument("--max_grad_norm", type=float, default=0.1)
     ap.add_argument("--scheduler", default="polynomial")
     ap.add_argument("--optim", default="adamw_torch",
-                    help="adamw_torch (default) or adamw_bnb_8bit if a T4 runs out of memory")
-    # Batch hiệu dụng = total_batch_size; số bước tích luỹ gradient tính từ batch mỗi GPU và số GPU.
+                    help="adamw_torch (default) or adamw_bnb_8bit if GPU memory is limited")
     ap.add_argument("--total_batch_size", type=int, default=32)
-    ap.add_argument("--per_device_batch_size", type=int, default=4)
+    ap.add_argument("--per_device_batch_size", type=int, default=8)
     ap.add_argument("--seed", type=int, default=516)
     ap.add_argument("--fp16", type=str2bool, default=None, help="default: on when CUDA is available")
     ap.add_argument("--gradient_checkpointing", type=str2bool, default=True)
@@ -59,11 +56,9 @@ def parse_args():
     ap.add_argument("--label_padding", choices=["upstream", "ignore"], default="upstream",
                     help="upstream: labels padded to decoder_max_len with <pad>, and the pads count "
                          "in the loss (original code). ignore: pads set to -100 (standard HF).")
-    # SICK++.
     ap.add_argument("--cs_loss_weight", type=float, default=0.5)
     ap.add_argument("--extra_decoder_init", choices=["random", "copy"], default="random",
                     help="random = effective upstream behaviour; copy = upstream intention")
-    # Chấm validation: ROUGE và BERTScore.
     ap.add_argument("--eval_strategy", choices=["auto", "epoch", "no"], default="auto")
     ap.add_argument("--eval_beams", type=int, default=5)
     ap.add_argument("--eval_batch_size", type=int, default=4)
@@ -71,18 +66,17 @@ def parse_args():
     ap.add_argument("--max_eval_samples", type=int, default=None)
 
     ap.add_argument("--max_hours", type=float, default=None,
-                    help="stop cleanly and save a checkpoint after this many hours (Kaggle: 11)")
+                    help="optional time limit in hours; stops cleanly and saves a checkpoint")
     ap.add_argument("--resume", action="store_true", help="resume from the last checkpoint in output_dir")
     ap.add_argument("--cleanup_checkpoints", action="store_true",
                     help="delete checkpoint-* folders after final_model is saved")
     ap.add_argument("--probe", action="store_true",
                     help="memory check: 3 optimizer steps on the longest training samples, nothing saved")
     ap.add_argument("--logging_steps", type=int, default=50)
-    ap.add_argument("--num_workers", type=int, default=2)
-    ap.add_argument("--disable_tqdm", action="store_true", help="plain log lines (better for Kaggle logs)")
+    ap.add_argument("--num_workers", type=int, default=0 if os.name == "nt" else 4)
+    ap.add_argument("--disable_tqdm", action="store_true", help="disable progress bar and print plain log lines")
     return ap.parse_args()
 
-# Mã hóa dữ liệu thành id token và attention_mask, giữ trong bộ nhớ.
 class SummarizationDataset(Dataset):
     def __init__(self, rows, tok, input_field, enc_len, dec_len, label_padding, with_cs):
         self.items = []
@@ -104,7 +98,6 @@ class SummarizationDataset(Dataset):
     def __getitem__(self, i):
         return self.items[i]
 
-# Gộp các mẫu thành batch.
 class Collator:
     def __init__(self, pad_id, label_padding, multiple=8):
         self.pad_id, self.label_padding, self.multiple = pad_id, label_padding, multiple
@@ -152,7 +145,6 @@ class SickTrainer(Seq2SeqTrainer):
             self._acc = [0.0, 0.0, 0]
         super().log(logs, *args, **kwargs)
 
-# Dừng train và lưu checkpoint khi đã chạy quá max_hours.
 class TimeBudget(TrainerCallback):
     def __init__(self, hours):
         self.limit = None if hours is None else hours * 3600
@@ -173,7 +165,6 @@ class TimeBudget(TrainerCallback):
             control.should_save = True
             self.triggered = True
 
-# Tính tổng thời gian train trên kaggle.
 class ElapsedTracker(TrainerCallback):
     FILE = "elapsed_train_seconds.json"
 
@@ -200,7 +191,6 @@ class ElapsedTracker(TrainerCallback):
                 return float(json.load(f)["seconds"])
         return 0.0
 
-# Đo thời gian mỗi epoch, in ra log và ước lượng thời gian còn lại.
 class EpochTimer(TrainerCallback):
     def __init__(self):
         self.epochs, self._t = [], None
@@ -239,7 +229,6 @@ def main():
     final_dir = os.path.join(args.output_dir, "final_model")
     os.makedirs(ckpt_dir, exist_ok=True)
 
-    # Nạp tokenizer và BART. Với sick và sickpp thêm hai token <I>, </I>.
     tok = AutoTokenizer.from_pretrained(args.model_name)
     base = BartForConditionalGeneration.from_pretrained(args.model_name)
     if args.mode in ("sick", "sickpp"):
@@ -257,7 +246,6 @@ def main():
               f"per_device={args.per_device_batch_size} grad_acc={grad_acc} fp16={fp16}")
         print("generation config:", model.generation_config.to_dict())
 
-    # Đọc hội thoại thô, sick và sick++ đọc hội thoại đã chèn tri thức.
     input_field = "dialogue" if args.mode == "base" else "input_text"
     train_rows = read_jsonl(os.path.join(args.data_dir, "train.jsonl"))
     val_rows = read_jsonl(os.path.join(args.data_dir, "validation.jsonl"))
@@ -275,7 +263,6 @@ def main():
                                   args.label_padding, with_cs=False)
     collator = Collator(tok.pad_token_id, args.label_padding)
 
-    # Chấm validation: giải mã tóm tắt sinh ra và nhãn thành chữ rồi tính ROUGE.
     def compute_metrics(eval_pred):
         preds, labels = eval_pred
         preds = np.where(preds != -100, preds, tok.pad_token_id)
@@ -287,7 +274,6 @@ def main():
         res["gen_len"] = float(np.mean([np.count_nonzero(p != tok.pad_token_id) for p in preds]))
         return {k: round(v, 4) for k, v in res.items()}
 
-    # Cấu hình training.
     targs = Seq2SeqTrainingArguments(
         output_dir=ckpt_dir,
         per_device_train_batch_size=args.per_device_batch_size,
@@ -336,7 +322,6 @@ def main():
             shutil.rmtree(ckpt_dir, ignore_errors=True)
         return
 
-    # Lưu mô hình cuối cùng. Với sick++, xuất mô hình BART thường.
     if args.mode == "sickpp":
         if trainer.is_world_process_zero():
             summarizer = trainer.model.export_summarizer()

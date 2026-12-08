@@ -1,4 +1,3 @@
-# Tạo lại tri thức thường thức cho SAMSum với COMET-ATOMIC 2020 (BART) và SBERT, dùng cho SICK và SICK++.
 import argparse
 import json
 import os
@@ -6,18 +5,19 @@ import re
 import sys
 import time
 
+if hasattr(sys.stdout, "reconfigure"):
+    sys.stdout.reconfigure(encoding="utf-8", errors="replace")
+
 import torch
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from sick_lib.common import SAMSUM_DIR, environment_info, save_json, short_path, split_sentences
 from sick_lib.data import read_jsonl
 
-# 5 quan hệ của COMET-ATOMIC 2020 được dùng trong SICK++.
 RELATIONS = ["HinderedBy", "xWant", "xIntent", "xNeed", "xReason"]
 
 TURN = re.compile(r"^\s*([^:\n]{1,40}):\s?(.*)$")
 
-# Tách hội thoại thành danh sách lượt nói.
 def split_turns(dialogue):
     turns = []
     for line in dialogue.replace("\r\n", "\n").split("\n"):
@@ -36,7 +36,6 @@ def split_turns(dialogue):
 def query(head, rel):
     return f"{head} {rel} [GEN]"
 
-# Mô hình COMET-ATOMIC 2020 (BART) - các tham số lấy từ config paper.
 class Comet:
     def __init__(self, path, device, fp16, num_beams):
         from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
@@ -56,7 +55,6 @@ class Comet:
         dec = self.tok.batch_decode(out, skip_special_tokens=True, clean_up_tokenization_spaces=False)
         return [[d.strip() for d in dec[i * self.k:(i + 1) * self.k]] for i in range(len(queries))]
 
-# Biến câu thành vector theo cách của Sentence-BERT.
 class Sbert:
     
     def __init__(self, name, device):
@@ -105,8 +103,7 @@ def main():
     ap.add_argument("--sbert_model", default="sentence-transformers/all-mpnet-base-v2")
     ap.add_argument("--fp16", action="store_true", help="half precision on GPU")
     ap.add_argument("--max_hours", type=float, default=None,
-                    help="stop COMET generation after this many hours, keep the cache, exit with code 3 "
-                         "(Kaggle: a commit over 12 h loses its output). Re-run to continue.")
+                    help="optional time limit in hours; keeps _query_cache.jsonl and exits with code 3 to resume later")
     ap.add_argument("--resume_cache", default=None, help="_query_cache.jsonl of an earlier, unfinished run")
     args = ap.parse_args()
 
@@ -117,7 +114,6 @@ def main():
         rows = read_jsonl(os.path.join(args.samsum, f"{split}.jsonl"))
         data[split] = rows[: args.train_limit] if (args.train_limit and split == "train") else rows
 
-    # Gom câu cần sinh tri thức (lượt nói mọi split, tóm tắt train), bỏ trùng và xếp theo độ dài.
     turns = {s: {r["id"]: split_turns(r["dialogue"]) for r in rows} for s, rows in data.items()}
     summ_sents = {}
     if "train" in data and not args.no_summary:
@@ -131,7 +127,6 @@ def main():
         heads.update(sents)
     queries = sorted({query(h, rel) for h in heads for rel in RELATIONS}, key=len)
 
-    # Chạy COMET và ghi lại kết quả.
     os.makedirs(args.out, exist_ok=True)
     cache_path = os.path.join(args.out, "_query_cache.jsonl")
     cache = load_cache(cache_path)
@@ -170,7 +165,6 @@ def main():
             torch.cuda.empty_cache()
     comet_seconds = time.time() - t0
 
-    # Chọn suy luận bằng SBERT.
     t1 = time.time()
     sbert = Sbert(args.sbert_model, device)
     texts = sorted(heads | {c for q in queries for c in cache[q]})
@@ -184,7 +178,6 @@ def main():
         k = int(torch.argmax(sims))
         return cs, {"out": cands[k][1], "relation": cands[k][0], "score": round(float(sims[k]), 4)}
 
-    # Ghi kết quả.
     base = os.path.join(args.out, "comet")
     stats, example = {}, None
     for split, per_split in turns.items():

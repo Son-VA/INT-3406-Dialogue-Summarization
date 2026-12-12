@@ -72,7 +72,7 @@ def find_nearest_coref(conv, index, word):
     return word
 
 
-# Rewrite pronouns into speaker names
+# Rewrite pronouns into speaker names from third person perspective
 def transform_perspective(conv):
     out = []
     for i, (name, utt) in enumerate(conv):
@@ -126,7 +126,8 @@ def sentence_tokenize(text):
     sentences = text.split("<stop>")[:-1]
     return [s.strip() for s in sentences]
 
-
+# TRIPLE: (S, V, O) of a sentence.
+# Merge triples created by OpenIE that shares 2 parts, keeping the longer third part
 def compress_triple(triples):
     merged = []
     for cur in triples:
@@ -162,6 +163,7 @@ def triples_for(conv, client):
     return triples
 
 
+# Extracts triple for a slice of one split and saves them as a chunk file
 def run_triples(args):
     with open(Path(args.in_dir) / f"{args.split}.json", encoding="utf8") as f:
         convs = read_conversations(json.load(f))[args.start:args.end]

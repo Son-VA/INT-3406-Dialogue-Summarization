@@ -1,29 +1,72 @@
 import argparse
+import bisect
 import json
 import pickle
-import re
+import subprocess
+import time
+import urllib.parse
+import urllib.request
 from pathlib import Path
 
-import neuralcoref
 import numpy as np
-import spacy
-from nltk.tokenize import word_tokenize
-from openie import StanfordOpenIE
 from tqdm import tqdm
-
-nlp = spacy.load("en")
-neuralcoref.add_to_pipe(nlp)
 
 FIRST = ["i", "me", "my"]
 SECOND = ["you", "u", "your"]
 THIRD = ["he", "she", "him", "her", "it", "his"]
 
-ALPHABETS = r"([A-Za-z])"
-PREFIXES = r"(Mr|St|Mrs|Ms|Dr|Prof|Capt|Cpt|Lt|Mt)[.]"
-SUFFIXES = r"(Inc|Ltd|Jr|Sr|Co)"
-STARTERS = r"(Mr|Mrs|Ms|Dr|He\s|She\s|It\s|They\s|Their\s|Our\s|We\s|But\s|However\s|That\s|This\s|Wherever)"
-ACRONYMS = r"([A-Z][.][A-Z][.](?:[A-Z][.])?)"
-WEBSITES = r"[.](com|net|org|io|gov|me|edu)"
+COREF_ANNOTATORS = "tokenize,ssplit,pos,lemma,ner,parse,coref"
+OPENIE_ANNOTATORS = "tokenize,ssplit,pos,lemma,ner,depparse,natlog,openie"
+
+
+class CoreNLPServer:
+    def __init__(self, home, port, memory):
+        self.port = port
+        self.cmd = [
+            "java",
+            f"-mx{memory}",
+            "-cp",
+            str(Path(home) / "*"),
+            "edu.stanford.nlp.pipeline.StanfordCoreNLPServer",
+            "-port",
+            str(port),
+            "-timeout",
+            "300000",
+        ]
+
+    def __enter__(self):
+        self.proc = subprocess.Popen(self.cmd, stdout=subprocess.DEVNULL, stderr=subprocess.DEVNULL)
+        for _ in range(300):
+            if self.proc.poll() is not None:
+                raise RuntimeError("CoreNLP server exited early")
+            try:
+                urllib.request.urlopen(f"http://localhost:{self.port}/ready", timeout=2)
+                return self
+            except OSError:
+                time.sleep(1)
+        self.proc.terminate()
+        raise RuntimeError("CoreNLP server did not start")
+
+    def __exit__(self, *exc):
+        self.proc.terminate()
+        self.proc.wait()
+
+    def annotate(self, text, annotators):
+        props = json.dumps(
+            {
+                "annotators": annotators,
+                "outputFormat": "json",
+                "ssplit.newlineIsSentenceBreak": "always",
+            }
+        )
+        url = f"http://localhost:{self.port}/?properties=" + urllib.parse.quote(props)
+        request = urllib.request.Request(
+            url,
+            data=text.encode("utf8"),
+            headers={"Content-Type": "text/plain; charset=utf-8"},
+        )
+        with urllib.request.urlopen(request, timeout=600) as response:
+            return json.loads(response.read().decode("utf8"))
 
 
 def read_conversations(data):
@@ -38,13 +81,12 @@ def read_conversations(data):
         convs.append(lines)
     return convs
 
-# Format into the form: "Speaker: Say sth"
+
 def split_speaker(line):
     name, _, sentence = line.partition(":")
     return name, sentence.replace(":", "")
 
 
-# Merge consecutive speaking turns of one person
 def merge_turns(conv):
     turns = []
     for line in conv:
@@ -56,78 +98,45 @@ def merge_turns(conv):
     return turns
 
 
-# Use neuralcoref to return coreference of a person/object
-def coref_clusters(text):
-    return nlp(text)._.coref_clusters
+def third_person_targets(data):
+    targets = {}
+    for mentions in data.get("corefs", {}).values():
+        head = next((m for m in mentions if m["isRepresentativeMention"]), None)
+        if head is None or head["type"] == "PRONOMINAL":
+            continue
+        for m in mentions:
+            if m["text"].lower() in THIRD and m["endIndex"] - m["startIndex"] == 1:
+                targets[(m["sentNum"], m["startIndex"])] = head["text"]
+    return targets
 
 
-def find_nearest_coref(conv, index, word):
-    context = ""
-    for i in range(index, -1, -1):
-        context = conv[i][1] + " " + context
-        for cluster in coref_clusters(context):
-            main = str(cluster.main)
-            if word in [str(m) for m in cluster.mentions] and main.lower() not in THIRD:
-                return main
-    return word
+def rewrite_turns(turns, server):
+    text = "\n".join(t[1] for t in turns)
+    starts, pos = [], 0
+    for _, utt in turns:
+        starts.append(pos)
+        pos += len(utt) + 1
 
+    data = server.annotate(text, COREF_ANNOTATORS)
+    targets = third_person_targets(data)
 
-# Rewrite pronouns into speaker names from third person perspective
-def transform_perspective(conv):
-    out = []
-    for i, (name, utt) in enumerate(conv):
-        words = []
-        for word in word_tokenize(utt):
-            low = word.lower()
+    words = [[] for _ in turns]
+    for s, sent in enumerate(data["sentences"], start=1):
+        for tok in sent["tokens"]:
+            k = bisect.bisect_right(starts, tok["characterOffsetBegin"]) - 1
+            low = tok["originalText"].lower()
             if low in FIRST:
-                words.append(name)
+                word = turns[k][0]
             elif low in SECOND:
-                try:
-                    words.append(conv[i + 1][0])
-                except IndexError:
-                    words.append(conv[i - 1][0])
-            elif low in THIRD:
-                words.append(find_nearest_coref(conv, i, word))
+                word = turns[k + 1][0] if k + 1 < len(turns) else turns[k - 1][0]
+            elif low in THIRD and (s, tok["index"]) in targets:
+                word = targets[(s, tok["index"])]
             else:
-                words.append(word)
-        out.append(" ".join(words) + " .")
-    return out
+                word = tok["originalText"]
+            words[k].append(word)
+    return [" ".join(w) + " ." for w in words]
 
-# Split a paragraph into sentences, preserving abbr, decimals, acronyms
-def sentence_tokenize(text):
-    text = " " + text + "  "
-    text = text.replace("\n", " ")
-    text = re.sub(PREFIXES, "\\1<prd>", text)
-    text = re.sub(WEBSITES, "<prd>\\1", text)
-    if "Ph.D" in text:
-        text = text.replace("Ph.D.", "Ph<prd>D<prd>")
-    text = re.sub(r"\s" + ALPHABETS + "[.] ", " \\1<prd> ", text)
-    text = re.sub(ACRONYMS + " " + STARTERS, "\\1<stop> \\2", text)
-    text = re.sub(ALPHABETS + "[.]" + ALPHABETS + "[.]" + ALPHABETS + "[.]", "\\1<prd>\\2<prd>\\3<prd>", text)
-    text = re.sub(ALPHABETS + "[.]" + ALPHABETS + "[.]", "\\1<prd>\\2<prd>", text)
-    text = re.sub(" " + SUFFIXES + "[.] " + STARTERS, " \\1<stop> \\2", text)
-    text = re.sub(" " + SUFFIXES + "[.]", " \\1<prd>", text)
-    text = re.sub(" " + ALPHABETS + "[.]", " \\1<prd>", text)
-    text = re.sub("([0-9])[.]([0-9])", "\\1<prd>\\2", text)
-    if "..." in text:
-        text = text.replace("...", "<prd><prd><prd>")
-    if "”" in text:
-        text = text.replace(".”", "”.")
-    if '"' in text:
-        text = text.replace('."', '".')
-    if "!" in text:
-        text = text.replace('!"', '"!')
-    if "?" in text:
-        text = text.replace('?"', '"?')
-    text = text.replace(".", ".<stop>")
-    text = text.replace("?", "?<stop>")
-    text = text.replace("!", "!<stop>")
-    text = text.replace("<prd>", ".")
-    sentences = text.split("<stop>")[:-1]
-    return [s.strip() for s in sentences]
 
-# TRIPLE: (S, V, O) of a sentence.
-# Merge triples created by OpenIE that shares 2 parts, keeping the longer third part
 def compress_triple(triples):
     merged = []
     for cur in triples:
@@ -151,32 +160,36 @@ def compress_triple(triples):
     return merged
 
 
-def triples_for(conv, client):
+def triples_for(conv, server):
+    texts = rewrite_turns(merge_turns(conv), server)
+    data = server.annotate("\n".join(texts), OPENIE_ANNOTATORS)
     triples = []
-    for utt in transform_perspective(merge_turns(conv)):
-        for sent in sentence_tokenize(utt):
-            if "?" in sent:
-                continue
-            found = client.annotate(sent)
-            if found:
-                triples.extend(compress_triple(found))
+    for sent in data["sentences"]:
+        if any(tok["word"] == "?" for tok in sent["tokens"]):
+            continue
+        found = sent.get("openie", [])
+        if found:
+            triples.extend(compress_triple(found))
     return triples
 
 
-# Extracts triple for a slice of one split and saves them as a chunk file
 def run_triples(args):
     with open(Path(args.in_dir) / f"{args.split}.json", encoding="utf8") as f:
         convs = read_conversations(json.load(f))[args.start:args.end]
     results = []
-    with StanfordOpenIE() as client:
-        for conv in tqdm(convs):
-            results.append(triples_for(conv, client))
+    with CoreNLPServer(args.corenlp_dir, args.port, args.memory) as server:
+        for i, conv in enumerate(tqdm(convs), start=args.start):
+            try:
+                results.append(triples_for(conv, server))
+            except Exception as err:
+                print("failed", i, err)
+                results.append([])
     out_dir = Path(args.out_dir)
     out_dir.mkdir(parents=True, exist_ok=True)
     with open(out_dir / f"{args.split}_triples_{args.start:05d}.pkl", "wb") as f:
         pickle.dump(results, f)
 
-# Turn triples into node text and a symmetric adj matrix padded to fixed size
+
 def build_graph(triples, size):
     adj = np.zeros([size, size])
     if not triples:
@@ -196,7 +209,6 @@ def build_graph(triples, size):
     return ". </s><s> ".join(nodes), adj
 
 
-# Merge chunk files of a split and writes the action text and adjacency files
 def run_graphs(args):
     out_dir = Path(args.out_dir)
     triples = []
@@ -220,6 +232,9 @@ def main():
     triples_cmd.add_argument("--split", required=True)
     triples_cmd.add_argument("--in_dir", default="corpus")
     triples_cmd.add_argument("--out_dir", default="sbart/data/graph")
+    triples_cmd.add_argument("--corenlp_dir", default="corenlp")
+    triples_cmd.add_argument("--port", type=int, default=9000)
+    triples_cmd.add_argument("--memory", default="4g")
     triples_cmd.add_argument("--start", type=int, default=0)
     triples_cmd.add_argument("--end", type=int, default=None)
     triples_cmd.set_defaults(func=run_triples)

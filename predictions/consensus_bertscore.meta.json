@@ -1,0 +1,19 @@
+{
+  "model": "consensus_bertscore",
+  "backbone": "consensus:sbart+sick+instructds",
+  "mode": "consensus",
+  "checkpoint_source": null,
+  "params": 0,
+  "gpu": "Tesla T4",
+  "train_hours": 0.0,
+  "infer_sec_per_dialogue": 0.039222,
+  "batch_size": 64,
+  "seed": null,
+  "n_test": 819,
+  "dataset_test_sha256": "bac9728a3f358493da3b2ca075f381e638702e278cf6ad057685aadaffaf78b5",
+  "selection_counts": {
+    "instructds": 305,
+    "sick": 333,
+    "sbart": 181
+  }
+}

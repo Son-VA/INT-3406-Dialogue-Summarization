@@ -12,12 +12,12 @@ sys.path.insert(0, str(REPO_ROOT))
 from eval.io_utils import SAMSUM_TEST, load_pred_map, read_jsonl
 
 ERROR_LABELS = [
-    "thieu_thong_tin_chinh",
+    "missing_info",
     "hallucination",
-    "sai_nguoi_noi_tham_chieu",
-    "sai_suy_luan_phu_dinh",
-    "lap_thua",
-    "khong_loi",
+    "wrong_speaker",
+    "contradiction",
+    "redundancy",
+    "no_error",
 ]
 
 
@@ -50,8 +50,8 @@ def parse_labels(raw, sid):
             raise SystemExit(f"id {sid}: nhãn lạ '{lbl}'")
         if lbl not in labels:
             labels.append(lbl)
-    if "khong_loi" in labels and len(labels) > 1:
-        raise SystemExit(f"id {sid}: không thể gán 'khong_loi' cùng nhãn lỗi khác")
+    if "no_error" in labels and len(labels) > 1:
+        raise SystemExit(f"id {sid}: không thể gán 'no_error' cùng nhãn lỗi khác")
     return labels
 
 

@@ -2,6 +2,6 @@
 
 | Mô hình | Backbone | Công bố (R-1 / R-2 / R-L) | Tái hiện (R-1 / R-2 / R-L) | Chênh lệch (R-1 / R-2 / R-L) | Nguyên nhân |
 | --- | --- | --- | --- | --- | --- |
-| S-BART | BART-base | 46.07 / 22.60 / 45.00 | | | |
+| S-BART | BART-base | 46.07 / 22.60 / 45.00 | 45.88 / 22.51 / 44.60 | -0.19 / -0.09 / -0.40 | Tự dựng lại đồ thị CoreNLP và STAC; chạy 1 seed thay vì trung bình 3 seed |
 | SICK | BART-large-xsum | 53.73 / 28.81 / 49.50 | | | |
 | InstructDS | Flan-T5-XL | 55.30 / 31.30 / 46.70 | | | |

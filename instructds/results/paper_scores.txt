@@ -1,0 +1,21 @@
+
+  0%|          | 0/819 [00:00<?, ?it/s]
+100%|██████████| 819/819 [00:00<00:00, 3480379.91it/s]
+11/25/2026 02:03:20 - INFO - __main__ - Evaluation on ['SAMSum']
+11/25/2026 02:03:20 - INFO - __main__ - 
+11/25/2026 02:03:20 - INFO - __main__ - Computing ROUGE V1 scores...
+11/25/2026 02:03:21 - INFO - ev_my_scores - 	rouge-1:	P: 59.28	R: 57.30	F1: 55.36
+11/25/2026 02:03:21 - INFO - ev_my_scores - 	rouge-2:	P: 33.56	R: 32.42	F1: 31.20
+11/25/2026 02:03:21 - INFO - ev_my_scores - 	rouge-l:	P: 55.20	R: 53.81	F1: 52.51
+11/25/2026 02:03:21 - INFO - __main__ - 
+11/25/2026 02:03:21 - INFO - __main__ - Computing ROUGE V2 scores...
+11/25/2026 02:03:21 - INFO - absl - Using default tokenizer.
+11/25/2026 02:03:22 - INFO - ev_my_scores - 	rouge-1:	P: 59.05	R: 57.05	F1: 55.13
+11/25/2026 02:03:22 - INFO - ev_my_scores - 	rouge-2:	P: 33.39	R: 32.24	F1: 31.05
+11/25/2026 02:03:22 - INFO - ev_my_scores - 	rouge-l:	P: 49.80	R: 48.22	F1: 46.56
+11/25/2026 02:03:22 - INFO - __main__ - 
+11/25/2026 02:03:22 - INFO - __main__ - Computing BERTScore...
+11/25/2026 02:03:22 - INFO - ev_my_scores - The BERTScore version: 0.3.12
+Some weights of RobertaModel were not initialized from the model checkpoint at roberta-large and are newly initialized: ['pooler.dense.bias', 'pooler.dense.weight']
+You should probably TRAIN this model on a down-stream task to be able to use it for predictions and inference.
+11/25/2026 02:03:28 - INFO - ev_my_scores - BERTScore - Prevision: 55.84, Recall: 54.95, F-1 measure: 55.34

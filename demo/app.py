@@ -21,15 +21,15 @@ def normalize_dialogue(text):
 
 
 class LiveModel:
-    def __init__(self, model_path, prompt_prefix="", allow_fp16=False):
+    def __init__(self, model_path, prompt_prefix="", allow_fp16=False, device_map=None):
         import torch
         from transformers import AutoModelForSeq2SeqLM, AutoTokenizer
 
-        self.device = "cuda" if torch.cuda.is_available() else "cpu"
+        use_cuda = torch.cuda.is_available()
         self.prompt_prefix = prompt_prefix
         self.tokenizer = AutoTokenizer.from_pretrained(model_path)
         # Flan-T5 overflows in fp16; allow fp16 only for BART when bf16 is unavailable.
-        if self.device == "cuda":
+        if use_cuda:
             if torch.cuda.is_bf16_supported():
                 dtype = torch.bfloat16
             elif allow_fp16:
@@ -37,9 +37,15 @@ class LiveModel:
             else:
                 dtype = torch.float32
             kwargs = {"torch_dtype": dtype}
+            if device_map is not None:
+                kwargs["device_map"] = device_map
         else:
             kwargs = {}
-        self.model = AutoModelForSeq2SeqLM.from_pretrained(model_path, **kwargs).to(self.device).eval()
+        model = AutoModelForSeq2SeqLM.from_pretrained(model_path, **kwargs)
+        if use_cuda and device_map is None:
+            model = model.to("cuda:0")
+        self.model = model.eval()
+        self.device = next(self.model.parameters()).device
 
     def summarize(self, dialogue, max_new_tokens=128, num_beams=4):
         import torch
@@ -67,7 +73,16 @@ def build_demo(test_path, pred_dir, bart_path, instructds_path):
         for k in ("bart_large", "sbart", "sick", "instructds")
     }
     live_bart = LiveModel(bart_path, allow_fp16=True) if bart_path else None
-    live_instruct = LiveModel(instructds_path, prompt_prefix=INSTRUCTDS_PROMPT) if instructds_path else None
+    instruct_map = None
+    if instructds_path:
+        import torch
+        if torch.cuda.is_available() and torch.cuda.device_count() > 1:
+            instruct_map = "auto"
+    live_instruct = (
+        LiveModel(instructds_path, prompt_prefix=INSTRUCTDS_PROMPT, device_map=instruct_map)
+        if instructds_path
+        else None
+    )
 
     def get_cached(key, sid, reason):
         if sid is None:

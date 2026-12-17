@@ -1,6 +1,5 @@
 # Bảng 2: So sánh các hệ thống trên tập test SAMSum (819 hội thoại)
 
-- Tập test SHA256: `bac9728a3f358493da3b2ca075f381e638702e278cf6ad057685aadaffaf78b5`
 - ROUGE: gói `rouge_score` (`use_stemmer=True`), cột R-L là `rougeLsum` (F1 x 100, Bootstrap mid).
 - BERTScore: `roberta-large`, không rescale (F1 x 100).
 - Độ dài TB: số token tách theo khoảng trắng (tham chiếu TB: 20.02).
@@ -15,6 +14,8 @@
 | SICK | 52.73 | 27.64 | 48.55 | 92.01 | 21.09 | 406.3M | 5.79 | 0.8924 | 2 x Tesla T4 |
 | SICK++ | 52.59 | 27.56 | 48.46 | 92.00 | 20.99 | 406.3M | 6.91 | 0.9017 | 2 x Tesla T4 |
 | InstructDS | 55.12 | 31.06 | 51.01 | 92.46 | 19.77 | 2.85B | - | 0.6290 | NVIDIA GeForce RTX 4070 Ti |
+
+- *S-BART dùng bản đại diện với `seed=42` (`predictions/sbart.jsonl`, cùng seed với `BART-base` và `BART-large`)
 
 ## Tách ROUGE theo số người nói và độ dài hội thoại
 

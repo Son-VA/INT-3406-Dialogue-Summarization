@@ -19,25 +19,27 @@ Tái hiện và so sánh S-BART (NAACL 2021), SICK / SICK++ (COLING 2022), Instr
 
 ## Dữ liệu SAMSum
 
-Mọi mô hình dùng chung bản SAMSum gốc từ arXiv (`corpus.7z`). Đặt 3 file `train.jsonl`, `validation.jsonl`, `test.jsonl` vào `data/samsum/` (thư mục `data/` nằm trong `.gitignore`, không commit lên Git), hoặc truyền đường dẫn riêng bằng `--test` / `--samsum_dir`. SHA256 bên dưới tính theo định dạng xuống dòng LF:
+Mọi mô hình dùng chung bản SAMSum gốc từ arXiv (`corpus.7z`) : `https://arxiv.org/src/1911.12237v2/anc/corpus.7z`.Đặt 3 file `train.json`, `validation.json`, `test.json` vào `data/samsum/` (thư mục `data/` nằm trong `.gitignore`, không commit lên Git), hoặc truyền đường dẫn riêng bằng `--test` / `--samsum_dir`.
 
-| Tập | Số mẫu | Ghi chú | SHA256 |
-| --- | ---: | --- | --- |
-| `train.jsonl` | 14.732 | 1 hội thoại rỗng (`id=13828807`) | `86941cc00f67f59ea6f68290df34152f51fdcf545056ab7e6dfc4ea9e9c407bc` |
-| `validation.jsonl` | 818 | | `0c72c0a12da3f4e7544abe3caf4f206555713160d94d25802e7ca0eb43de3e0b` |
-| `test.jsonl` | 819 | | `bac9728a3f358493da3b2ca075f381e638702e278cf6ad057685aadaffaf78b5` |
+| Tập | Số mẫu | Ghi chú |
+| --- | ---: | --- |
+| `train.json` | 14.732 | 1 hội thoại rỗng (`id=13828807`) |
+| `validation.json` | 818 | |
+| `test.json` | 819 | |
 
 ## Quy ước file kết quả
 
 Mỗi mô hình lưu hai file trong `predictions/`:
 
 1. `predictions/<model>.jsonl`: đủ 819 dòng khớp `id` tập test, mỗi dòng dạng:
+
    ```json
    {"id": "13862856", "summary": "Hannah needs Betty's number and Amanda tells her to ask Larry."}
    ```
+
 2. `predictions/<model>.meta.json`: cùng dạng với `predictions/lead3.meta.json`.
 
-Tên file của 8 hệ thống trong Bảng 2: `lead3`, `longest3`, `bart_base`, `bart_large`, `sbart`, `sick`, `sickpp`, `instructds`. Mỗi paper có thêm kết quả từ script gốc (Bảng 1) và file `CHANGES.md`.
+Tên file của 8 hệ thống trong Bảng 2: `lead3`, `longest3`, `bart_base`, `bart_large`, `sbart`, `sick`, `sickpp`, `instructds`. Mỗi paper có thêm kết quả từ script gốc (Bảng 1).
 
 ## Cài đặt và chạy
 

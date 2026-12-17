@@ -13,6 +13,7 @@ Chọn từ 3 mô hình `S-BART`, `SICK`, `InstructDS` bản tóm tắt có tổ
 | Consensus (BERTScore) | 54.47 | 29.95 | 50.35 | 92.38 | 19.52 | 181 (22.1%) / 333 (40.7%) / 305 (37.2%) |
 
 Chênh lệch so với mô hình đơn tốt nhất (`InstructDS`):
+
 - `Consensus (ROUGE-1)`: R-1 `-0.47`, R-2 `-1.36`, R-Lsum `-0.78`, BERTScore F1 `-0.17`.
 - `Consensus (BERTScore)`: R-1 `-0.65`, R-2 `-1.11`, R-Lsum `-0.66`, BERTScore F1 `-0.08`.
 
